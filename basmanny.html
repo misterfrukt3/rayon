@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Районы у Бауманской · Район</title>
+  <link rel="stylesheet" href="{{SITE_BASE}}/assets/mash-rayon/analysis-card.css">
+  <style>
+    :root {
+      color-scheme: light;
+      font: 16px/1.55 Inter, system-ui, sans-serif;
+      color: #18231e;
+      background: #f5f6f2;
+    }
+    body { margin: 0; }
+    main { max-width: 70rem; margin: 0 auto; padding: clamp(1.25rem, 5vw, 3.5rem); }
+    h1 { font-size: clamp(1.85rem, 5vw, 3rem); line-height: 1.15; margin: 0 0 1.5rem; }
+    h2 { font-size: 1.15rem; margin: 0; }
+    form { max-width: 47rem; }
+    label { display: block; font-weight: 600; margin-bottom: .4rem; }
+    .controls { display: flex; flex-wrap: wrap; gap: .5rem; }
+    input, button {
+      font: inherit;
+      border: 1px solid #819488;
+      border-radius: .5rem;
+      padding: .6rem .9rem;
+    }
+    input { flex: 1 1 18rem; min-width: 0; background: #fff; color: inherit; }
+    button { cursor: pointer; background: #174537; color: #fff; }
+    button:disabled { opacity: .65; cursor: wait; }
+    .examples { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .8rem; }
+    .examples button { background: #fff; color: #174537; padding: .35rem .65rem; }
+    #suggestions { display: flex; flex-wrap: wrap; gap: .5rem; }
+    #suggestions button { background: #fff; color: #174537; }
+    #public-reports:not(:empty) { margin-top: 1rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Районы у Бауманской</h1>
+    <form id="address-form">
+      <label for="address">Адрес дома</label>
+      <div class="controls">
+        <input id="address" list="address-list" required maxlength="200" autocomplete="off"
+          value="Гороховский переулок, 21">
+        <datalist id="address-list"></datalist>
+        <button type="submit">Показать сведения</button>
+      </div>
+    </form>
+    <nav class="examples" aria-label="Примеры по районам">
+      <button type="button" data-example="Гороховский переулок, 21">Басманный</button>
+      <button type="button" data-example="1-й Басманный переулок, 5/20, стр. 1">Красносельский</button>
+      <button type="button" data-example="Красноказарменная улица, 12, корп. 1">Лефортово</button>
+      <button type="button" data-example="улица Олений Вал, 24, корп. 1">Сокольники</button>
+      <button type="button" data-example="1-й Коптельский переулок, 9, стр. 1">Мещанский</button>
+      <button type="button" data-example="1-й Гончарный переулок, 7">Таганский</button>
+      <button type="button" data-example="1-й Колобовский переулок, 10, стр. 1">Тверской</button>
+      <button type="button" data-example="1-я Ямская улица, 10">Марьина Роща</button>
+      <button type="button" data-example="1-й Зборовский переулок, 11">Преображенское</button>
+      <button type="button" data-example="1-й Кирпичный переулок, 15">Соколиная Гора</button>
+    </nav>
+    <p id="progress" role="status"></p>
+    <div id="suggestions"></div>
+    <div id="sections"></div>
+    <div id="public-reports"></div>
+  </main>
+  <script type="module">
+    import { renderAnalysisCard, renderPublicReports } from '{{SITE_BASE}}/assets/mash-rayon/analysis-card.js'
+
+    const siteBase = '{{SITE_BASE}}'
+    const form = document.querySelector('#address-form')
+    const address = document.querySelector('#address')
+    const addressList = document.querySelector('#address-list')
+    const button = form.querySelector('button')
+    const progress = document.querySelector('#progress')
+    const suggestions = document.querySelector('#suggestions')
+    const sections = document.querySelector('#sections')
+    const publicReports = document.querySelector('#public-reports')
+    const examples = document.querySelectorAll('[data-example]')
+    let suggestionTimer
+    let activeRequest
+
+    for (const example of examples) {
+      example.addEventListener('click', () => {
+        address.value = example.dataset.example
+        form.requestSubmit()
+      })
+    }
+
+    address.addEventListener('input', () => {
+      clearTimeout(suggestionTimer)
+      const query = address.value.trim()
+      addressList.replaceChildren()
+      if (query.length < 3) return
+      suggestionTimer = setTimeout(async () => {
+        try {
+          const response = await fetch(siteBase + '/api/addresses?q=' + encodeURIComponent(query))
+          const data = await response.json()
+          if (address.value.trim() === query) {
+            addressList.replaceChildren(...data.suggestions.map(value => new Option(value)))
+          }
+        } catch {
+          addressList.replaceChildren()
+        }
+      }, 220)
+    })
+
+    function postAddress(path, value, signal) {
+      return fetch(siteBase + path, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ address: value }),
+        signal,
+      })
+    }
+
+    async function loadPublicReports(value, signal) {
+      try {
+        const response = await postAddress('/api/public-reports', value, signal)
+        const data = await response.json()
+        if (signal.aborted) return
+        if (response.ok) renderPublicReports(publicReports, data, { sourceBase: siteBase })
+        else if (response.status >= 500) renderPublicReports(publicReports, { status: 'unavailable' })
+        else publicReports.replaceChildren()
+      } catch {
+        if (!signal.aborted) renderPublicReports(publicReports, { status: 'unavailable' })
+      }
+    }
+
+    form.addEventListener('submit', async event => {
+      event.preventDefault()
+      activeRequest?.abort()
+      const request = new AbortController()
+      activeRequest = request
+      const { signal } = request
+      const value = address.value
+      button.disabled = true
+      for (const example of examples) example.disabled = true
+      progress.textContent = 'Подбираем источники и анализируем сведения…'
+      suggestions.replaceChildren()
+      sections.replaceChildren()
+      renderPublicReports(publicReports, { status: 'loading' })
+      loadPublicReports(value, signal)
+      try {
+        const response = await postAddress('/api/address-analysis', value, signal)
+        const data = await response.json()
+        if (signal.aborted) return
+        if (!response.ok) {
+          const message = {
+            address_requires_detail: 'Уточните корпус или строение.',
+            address_not_found: 'Адрес не найден в подключённых районах.',
+            invalid_address: 'Введите адрес дома.',
+          }
+          progress.textContent = message[data.error] || 'Запрос не удался. Попробуйте ещё раз.'
+          for (const value of data.suggestions || []) {
+            const option = document.createElement('button')
+            option.type = 'button'
+            option.textContent = value
+            option.addEventListener('click', () => {
+              address.value = value
+              form.requestSubmit()
+            })
+            suggestions.append(option)
+          }
+          return
+        }
+        progress.textContent = data.address + ' · ' + data.district
+        renderAnalysisCard(sections, data, { sourceBase: siteBase })
+      } catch {
+        if (!signal.aborted) progress.textContent = 'Не удалось связаться с сервисом. Попробуйте ещё раз.'
+      } finally {
+        if (!signal.aborted) {
+          button.disabled = false
+          for (const example of examples) example.disabled = false
+        }
+      }
+    })
+  </script>
+</body>
+</html>

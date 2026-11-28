@@ -1,0 +1,11 @@
+FROM python:3.12-slim-bookworm
+
+WORKDIR /app
+COPY . .
+ENV PYTHONUNBUFFERED=1 \
+    PYTHONDONTWRITEBYTECODE=1 \
+    HOST=0.0.0.0 \
+    PORT=8765
+USER 10001:10001
+EXPOSE 8765
+CMD ["python", "server.py"]

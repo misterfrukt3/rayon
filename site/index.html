@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Найдите квартиру в Москве и проверьте, что известно о доме и районе.">
+  <meta name="theme-color" content="#101519">
+  <title>Район — аренда в Москве</title>
+  <link rel="stylesheet" href="{{SITE_BASE}}/assets/site/vendor/leaflet.css">
+  <link rel="stylesheet" href="{{SITE_BASE}}/assets/mash-rayon/analysis-card.css">
+  <link rel="stylesheet" href="{{SITE_BASE}}/assets/site/style.css">
+  <script defer src="{{SITE_BASE}}/assets/site/vendor/leaflet.js"></script>
+  <script type="module" src="{{SITE_BASE}}/assets/site/app.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="{{SITE_BASE}}/" aria-label="Район — каталог квартир">
+      <span class="brand-mark" aria-hidden="true">Р</span><span>Район</span>
+    </a>
+    <nav aria-label="Разделы сайта">
+      <a href="{{SITE_BASE}}/" aria-current="page" id="catalog-navigation">Квартиры</a>
+      <button type="button" class="button quiet" id="open-house-check" aria-haspopup="dialog">Проверить дом</button>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="workspace" id="catalog" hidden aria-label="Каталог и карта">
+      <section class="catalog-panel" aria-labelledby="catalog-title">
+        <div class="catalog-head">
+          <p class="city">Москва <span>·</span> Долгосрочная аренда</p>
+          <h1 id="catalog-title">Найти квартиру</h1>
+          <button type="button" class="button primary" id="open-assistant">Подобрать с ИИ</button>
+          <p class="demo-notice">Адреса, цены и отметки на карте условные.</p>
+        </div>
+        <form id="filters" class="filters">
+          <label class="district-control">Район
+            <select name="district" id="district-filter"><option value="">Все открытые районы</option></select>
+          </label>
+          <label>Цена до, ₽ в месяц
+            <input name="maxPrice" type="number" min="1" step="1" inputmode="numeric" placeholder="Любая">
+          </label>
+          <label>Комнаты
+            <select name="rooms">
+              <option value="">Любое число</option><option value="0">Студия</option>
+              <option value="1">1 комната</option><option value="2">2 комнаты</option>
+              <option value="3">3 комнаты</option><option value="4">4 комнаты</option>
+            </select>
+          </label>
+          <label class="area-control">Площадь от, м²
+            <input name="minArea" type="number" min="1" step="1" inputmode="numeric" placeholder="Любая">
+          </label>
+          <button type="reset" class="button quiet">Сбросить</button>
+        </form>
+        <div class="results-bar">
+          <h2 id="results-title">Объявления</h2>
+          <p id="result-count" aria-live="polite"></p>
+        </div>
+        <p id="catalog-status" class="notice" role="status">Загружаем объявления…</p>
+        <ul id="listing-results" class="listing-results" aria-labelledby="results-title"></ul>
+      </section>
+      <section id="map-shell" class="map-shell" aria-label="Карта доступных районов Москвы">
+        <div id="map"></div>
+        <div class="map-caption"><span class="coverage-dot" aria-hidden="true"></span><span id="coverage-text">Доступные районы</span></div>
+        <p id="map-status" class="map-status" role="status" hidden></p>
+      </section>
+    </section>
+
+  </main>
+
+  <dialog class="app-dialog listing-dialog" id="listing-page" aria-label="Карточка объявления">
+      <div class="dialog-head listing-toolbar">
+        <span>Карточка объявления</span>
+        <form method="dialog"><button class="button quiet" type="submit" aria-label="Закрыть карточку">Закрыть</button></form>
+      </div>
+      <p id="listing-status" class="notice" role="status" hidden></p>
+      <article id="listing" hidden>
+        <div class="listing-overview">
+          <div class="listing-photo" id="listing-gallery"></div>
+        <header class="listing-head">
+          <div>
+            <p class="city" id="listing-district"></p>
+            <h1 id="listing-title"></h1>
+            <p id="listing-spec"></p>
+          </div>
+          <div class="rent">
+            <p id="listing-price"></p>
+            <p id="listing-checked"></p>
+          </div>
+          <dl class="listing-facts" id="listing-facts"></dl>
+          <p id="listing-description" class="listing-description"></p>
+        </header>
+        </div>
+        <div id="listing-analysis"></div>
+      </article>
+  </dialog>
+
+  <dialog class="app-dialog" id="assistant" aria-labelledby="assistant-title">
+    <div class="dialog-head">
+      <h2 id="assistant-title">Подбор с ИИ</h2>
+      <form method="dialog"><button type="submit" class="button quiet" aria-label="Закрыть подбор">Закрыть</button></form>
+    </div>
+    <p class="assistant-tip">Напишите, где хотите жить, какой у вас бюджет и сколько нужно комнат.</p>
+    <div class="chat" id="chat" role="log" aria-live="polite"></div>
+    <form class="composer" id="assistant-form">
+      <label class="visually-hidden" for="message">Запрос для подбора квартир</label>
+      <input id="message" name="message" required maxlength="500" autocomplete="off" placeholder="Однушка до 100 тысяч в Басманном">
+      <button type="submit" class="button primary">Найти</button>
+    </form>
+    <div class="assistant-actions">
+      <button type="button" class="button quiet" id="show-results">Посмотреть выдачу</button>
+    </div>
+  </dialog>
+  <dialog class="app-dialog house-check" id="house-check" aria-labelledby="house-check-title">
+    <div class="dialog-head">
+      <h2 id="house-check-title">Проверить дом</h2>
+      <form method="dialog"><button type="submit" class="button quiet" aria-label="Закрыть проверку дома">Закрыть</button></form>
+    </div>
+    <form id="house-check-form" class="house-check__form">
+      <label for="house-address">Адрес дома в Москве</label>
+      <div class="composer house-check__composer">
+        <input id="house-address" required maxlength="200" autocomplete="off" placeholder="Улица и номер дома" autofocus>
+        <button type="submit" class="button primary">Показать</button>
+      </div>
+    </form>
+    <ul class="house-check__suggestions" id="house-address-suggestions" aria-label="Найденные адреса" hidden></ul>
+    <button type="button" class="button quiet house-check__example" id="house-address-example">Гороховский переулок, 21</button>
+    <div class="house-check__result" id="house-check-result"></div>
+  </dialog>
+  <noscript><p class="notice">Для карты, подбора квартир и проверки дома включите JavaScript.</p></noscript>
+</body>
+</html>

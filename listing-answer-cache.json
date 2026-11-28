@@ -1,0 +1,519 @@
+{
+  "version": 1,
+  "records": {
+    "apt-01:overview": {
+      "listingId": "apt-01",
+      "question": null,
+      "sourcesDigest": "f6ce61513c14c05f083cdab0166db51808a06f5545ec53f13b887cfe89705355",
+      "sourceIds": [
+        "lift",
+        "dry-entry"
+      ],
+      "model": "qwen3-4b-instruct-2507",
+      "completionId": "chatcmpl-mTeaP4Pte2DJpeB1vg0nABiQGkl6neIX",
+      "generatedAt": "2026-11-15T14:35:04+00:00"
+    },
+    "apt-01:ask:f6dc7898ed14fe16babaa7298f7f9aa715b009a0a723dbb713fa5030e7069a3c": {
+      "listingId": "apt-01",
+      "question": "Что известно о лифте?",
+      "sourcesDigest": "b5e83fd9dedbfbcaded2ceca83cdd62aa8f3b5455f34978e8b68ba0b4249e7ab",
+      "sourceIds": [
+        "lift"
+      ],
+      "model": "qwen3-4b-instruct-2507",
+      "completionId": "chatcmpl-UkZA7BvRslHf5ROFpTmA3kFn2eTx9RHr",
+      "generatedAt": "2026-11-15T14:35:05+00:00"
+    },
+    "apt-01:ask:02f919048affb1d43794aa69dfde7c2f4ee9a24484c334046745209d779392c3": {
+      "listingId": "apt-01",
+      "question": "Освещён ли проход к подъезду?",
+      "sourcesDigest": "dad4236cc4800bac1f2bdd09967582a95e6c565a4d4c23088f1a4cea47063838",
+      "sourceIds": [
+        "lit-path"
+      ],
+      "model": "qwen3-4b-instruct-2507",
+      "completionId": "chatcmpl-WiLS3BgAURssPhdAPybStzQeqMMkFZ7Y",
+      "generatedAt": "2026-11-15T14:35:06+00:00"
+    },
+    "apt-01:ask:c5476f2fe206b24f83bbe577958a3550b94f0bd8bfba7c991689e6fa8dbf8aaf": {
+      "listingId": "apt-01",
+      "question": "Какой тип лифта установлен?",
+      "sourcesDigest": "09c185d7cef93ba248248a7ec4ffb8ef417a86c7535ef284e69442a0de72ab25",
+      "sourceIds": [],
+      "model": "qwen3-4b-instruct-2507",
+      "completionId": "chatcmpl-JLtH0sPICWEzcRtGUVntp8oiRhLeinWZ",
+      "generatedAt": "2026-11-15T14:35:06+00:00"
+    },
+    "apt-02:overview": {
+      "listingId": "apt-02",
+      "question": null,
+      "sourcesDigest": "2f97bbc55355dfff8204722a82d78e6f579f5a6daae4740f02e358537ef9d65b",
+      "sourceIds": [
+        "metro"
+      ],
+      "model": "qwen3-4b-instruct-2507",
+      "completionId": "chatcmpl-j4kMQkMJ2I06reW7qy4wJc7ZbwLuc4Qk",
+      "generatedAt": "2026-11-15T14:35:07+00:00"
+    },
+    "apt-02:ask:ce38d3cbbf8c17303aeb1499b0928683858b28f5a8e47d92b8604beb88cbae80": {
+      "listingId": "apt-02",
+      "question": "Есть ли обход по дороге к метро?",
+      "sourcesDigest": "dbc760740b551965acde29a5f65764bbe9d823c388abeb410eb76dacc7f435b5",
+      "sourceIds": [
+        "metro"
+      ],
+      "model": "qwen3-4b-instruct-2507",
+      "completionId": "chatcmpl-QyqpjxAiB8MMyiyG6koA9epWi8y7djXw",
+      "generatedAt": "2026-11-15T14:35:08+00:00"
+    },
+    "apt-02:ask:de1e67c86411a4c9e254c50f28e21ecefb1a88b8e226bcc3daa5d6878b02a6ff": {
+      "listingId": "apt-02",
+      "question": "Где можно оставить велосипед?",
+      "sourcesDigest": "e9f072ed3e6eb5f72f85449c97eb9b390e200288d3cb88fd5a56f9040edfbff3",
+      "sourceIds": [
+        "bikes"
+      ],
+      "model": "qwen3-4b-instruct-2507",
+      "completionId": "chatcmpl-WsN4VdvLtzIN166m8Vf5sdvWOfuHo3Z7",
+      "generatedAt": "2026-11-15T14:35:08+00:00"
+    },
+    "apt-02:ask:4c45f1eca02679a25e8dd7d2c0a144356f89ce3d2d81bcff701c3a371263af60": {
+      "listingId": "apt-02",
+      "question": "Как долго идти до метро пешком?",
+      "sourcesDigest": "0305a346b375e2dd1a98207393b987a5a4e9cd04139842f362de7b954c6b5a3c",
+      "sourceIds": [],
+      "model": "qwen3-4b-instruct-2507",
+      "completionId": "chatcmpl-A97C4mk7xE2pfDddtmzpfSqNlw3yE5av",
+      "generatedAt": "2026-11-15T14:35:09+00:00"
+    },
+    "apt-03:overview": {
+      "listingId": "apt-03",
+      "question": null,
+      "sourcesDigest": "4592bb5901f3e97a16c11d547056c8f65444608132595e6a4b723a8575940eb5",
+      "sourceIds": [
+        "stroller-space",
+        "step"
+      ],
+      "model": "qwen3-4b-instruct-2507",
+      "completionId": "chatcmpl-ylmDREP1x25zyR0wNbHCw1tg43GbqbNp",
+      "generatedAt": "2026-11-15T14:35:10+00:00"
+    },
+    "apt-03:ask:b7b1ec2a1f583a6fb9271ffc687ac73ea62b759cf09c60eb2d01671c509222c9": {
+      "listingId": "apt-03",
+      "question": "Где оставить коляску?",
+      "sourcesDigest": "0b1b4ce9d78a974c3829931b192d757ef1f6155fa7da4168a027f3923c881517",
+      "sourceIds": [
+        "stroller-space"
+      ],
+      "model": "qwen3-4b-instruct-2507",
+      "completionId": "chatcmpl-5lgu1zMzjhvTiwDliuA37FK0u2kLhobt",
+      "generatedAt": "2026-11-15T14:35:11+00:00"
+    },
+    "apt-03:ask:e3764ca49fd545a29059e0555e287bd5d9615c1ba3c26487bbe40e5a7f56925c": {
+      "listingId": "apt-03",
+      "question": "Есть ли ступени у входа?",
+      "sourcesDigest": "9605c26bd182405ce42eb2d7256b48bd3c75ce6ae86e68794ea074631a9792a2",
+      "sourceIds": [
+        "step"
+      ],
+      "model": "qwen3-4b-instruct-2507",
+      "completionId": "chatcmpl-DpvFybj5tiZWniHnlM8XtStulSY57RLc",
+      "generatedAt": "2026-11-15T14:35:11+00:00"
+    },
+    "apt-03:ask:a80321979117c01a7bb02d1b8a078fb48d78cbd5e15816228fc49896d6e921d9": {
+      "listingId": "apt-03",
+      "question": "Что известно о лифте в этом корпусе?",
+      "sourcesDigest": "9ba4876f635831eb8dede514a133fc4cd66d35f10e0844b8feec8fdaf07dd115",
+      "sourceIds": [],
+      "model": "qwen3-4b-instruct-2507",
+      "completionId": "chatcmpl-Bc2OyxHpEOXCrpSjciuOzoeCfVTryZPH",
+      "generatedAt": "2026-11-15T14:35:12+00:00"
+    },
+    "apt-04:overview": {
+      "listingId": "apt-04",
+      "question": null,
+      "sourcesDigest": "e23c404f055728ddd9b96adb635021d9afdbdf5891754f7223394830305b909e",
+      "sourceIds": [
+        "courtyard",
+        "freight-lift",
+        "ramp-entry"
+      ],
+      "model": "qwen3-4b-instruct-2507",
+      "completionId": "chatcmpl-qh8sIbauQMWRvAbPBl6Os3xNkh8f92ip",
+      "generatedAt": "2026-11-15T14:35:13+00:00"
+    },
+    "apt-04:ask:98feedc9859083945315960423487ffd4a959635605ca742b6efd9748ee13909": {
+      "listingId": "apt-04",
+      "question": "Есть ли грузовой лифт?",
+      "sourcesDigest": "aef65b741c27314c338af593e09328ca0618a1b599329e110fa9fc5982db2cd3",
+      "sourceIds": [
+        "freight-lift"
+      ],
+      "model": "qwen3-4b-instruct-2507",
+      "completionId": "chatcmpl-t0A6mrpZAXYA2AKDBs5LEMFPBCnspakp",
+      "generatedAt": "2026-11-15T14:35:14+00:00"
+    },
+    "apt-04:ask:260ef51ea370a3a4b438892efd8e68d627317717b4382e70887e56d92ffee093": {
+      "listingId": "apt-04",
+      "question": "Можно ли зайти с коляской?",
+      "sourcesDigest": "9507abd9849357cb3524ed84c0224daf3dea041d235f518ed13d16de337e1649",
+      "sourceIds": [
+        "ramp-entry"
+      ],
+      "model": "qwen3-4b-instruct-2507",
+      "completionId": "chatcmpl-71oN9UFPPqKVOdvoAcIkrEqUEK2JukHq",
+      "generatedAt": "2026-11-15T14:35:14+00:00"
+    },
+    "apt-04:ask:0e78cf3250776d39b028c8fb5d8d3782a145c14f85f1de354cd63bc4bb50639b": {
+      "listingId": "apt-04",
+      "question": "Подойдёт ли лифт для шкафа длиной два метра?",
+      "sourcesDigest": "ff7c84040185dbccfe77f19866c4618653d3bf918beb686f097f5b8859082dd6",
+      "sourceIds": [],
+      "model": "qwen3-4b-instruct-2507",
+      "completionId": "chatcmpl-Xho2jdXGs1TavgIi3MyMyRY40ZVmfVDo",
+      "generatedAt": "2026-11-15T14:35:15+00:00"
+    },
+    "apt-07:overview": {
+      "listingId": "apt-07",
+      "question": null,
+      "sourcesDigest": "f2a2866122240e5414dee0e190c4ec74729619bf2f45126f9a10ec3bbfc8c7ca",
+      "sourceIds": [
+        "quiet-weekdays",
+        "loud-unloading"
+      ],
+      "model": "qwen3-4b-instruct-2507",
+      "completionId": "chatcmpl-GwFMfnJ1gJIfuzAGgRryHix8nuksHQ4K",
+      "generatedAt": "2026-11-15T14:35:16+00:00"
+    },
+    "apt-07:ask:8663d205f6c73a2efc6deaa09b0bac1f3bb6051ffa343796b7f3b4f05b044bf6": {
+      "listingId": "apt-07",
+      "question": "Что пишут про шум вечером?",
+      "sourcesDigest": "786ed665b6a0dedef88f2aba6c7aff5bb86f84f3d5f4034fbc506208f5bf2cac",
+      "sourceIds": [
+        "quiet-weekdays"
+      ],
+      "model": "qwen3-4b-instruct-2507",
+      "completionId": "chatcmpl-s4HBjNLOV4pBGZzwnQpiEOlU1LHSb1Jk",
+      "generatedAt": "2026-11-15T14:35:17+00:00"
+    },
+    "apt-07:ask:7aa77b5208ddd3d221594598730ee47d18a3814ee34d2bdf77e4a4265a35dd61": {
+      "listingId": "apt-07",
+      "question": "Куда курьер может положить посылку?",
+      "sourcesDigest": "a2411f1c1160582dd4c12035f6baa7deb89633557a30ee9c3657ba1f762ec411",
+      "sourceIds": [
+        "parcel-box"
+      ],
+      "model": "qwen3-4b-instruct-2507",
+      "completionId": "chatcmpl-AIT0VmIpY2K3a4Gltak2USEGsCUWVdG3",
+      "generatedAt": "2026-11-15T14:35:17+00:00"
+    },
+    "apt-07:ask:f6ff732ba80b4e4a27ed4cfede242675e170398d5b448875acd964b92e855f27": {
+      "listingId": "apt-07",
+      "question": "Какой интернет доступен в квартире?",
+      "sourcesDigest": "555f60bfdca1f6f25661fc53f7b6875f243eb3f2587485b49a93cc86d379ab89",
+      "sourceIds": [],
+      "model": "qwen3-4b-instruct-2507",
+      "completionId": "chatcmpl-kUKmhoPKXfTIO3kSWaSyZY0ydZPY4TAj",
+      "generatedAt": "2026-11-15T14:35:18+00:00"
+    },
+    "apt-08:overview": {
+      "listingId": "apt-08",
+      "question": null,
+      "sourcesDigest": "a44ee8759319e9f4599134a97721a9e289d7649fe34435cb803c0ae8a2f119d9",
+      "sourceIds": [
+        "straight-entry",
+        "lift-step"
+      ],
+      "model": "qwen3-4b-instruct-2507",
+      "completionId": "chatcmpl-2EWo4AIjX24MJ2wxXs3X1vxTS7BAFHCH",
+      "generatedAt": "2026-11-15T14:35:19+00:00"
+    },
+    "apt-08:ask:c4e928af9da4173fcc3770e74a9da474475d17d55132ccc186b4d26ed8b4b740": {
+      "listingId": "apt-08",
+      "question": "Есть ли ступени у входа в подъезд?",
+      "sourcesDigest": "cfa66770525935c9cc53806d7ada60d7b0718bc674d06dd6e846557498988faf",
+      "sourceIds": [
+        "straight-entry"
+      ],
+      "model": "qwen3-4b-instruct-2507",
+      "completionId": "chatcmpl-sLk2UFCX8CNx6Qz4wnTSAsO5S0x9kH0E",
+      "generatedAt": "2026-11-15T14:35:19+00:00"
+    },
+    "apt-08:ask:925bc9b802c73eaeba10145f0b13d7e09c4f1305c4a95ea0fe9d6a43fb80c02f": {
+      "listingId": "apt-08",
+      "question": "Можно ли дойти до лифта без ступеней?",
+      "sourcesDigest": "420b552da2f08f488b4d4583871d9da687bc2dfd03fb8a01f231aa9dc7861aef",
+      "sourceIds": [
+        "lift-step"
+      ],
+      "model": "qwen3-4b-instruct-2507",
+      "completionId": "chatcmpl-TyIZPj0kMX13rh6vBOA6lcTCKXfwHdDo",
+      "generatedAt": "2026-11-15T14:35:20+00:00"
+    },
+    "apt-08:ask:cf0cf8d3fd3fd22ed925346228793ba33aa1f1b49e08561d489be0471f8814de": {
+      "listingId": "apt-08",
+      "question": "Какая ширина двери лифта?",
+      "sourcesDigest": "c4c8a43260f563f71fd43480dbc669b7744b00fc539d16a79a3bb85254d3108b",
+      "sourceIds": [],
+      "model": "qwen3-4b-instruct-2507",
+      "completionId": "chatcmpl-mkakTi3UnTaQUuM8L5UhiYN2EbBgwCV2",
+      "generatedAt": "2026-11-15T14:35:20+00:00"
+    },
+    "apt-09:overview": {
+      "listingId": "apt-09",
+      "question": null,
+      "sourcesDigest": "f6e43038f95daa08798b2727a0094ff888a88614e12c6efd98b64d06e2bcd6b4",
+      "sourceIds": [
+        "quiet-room"
+      ],
+      "model": "qwen3-4b-instruct-2507",
+      "completionId": "chatcmpl-foORLU6V7KAmsfN5b4WaU9ROAaZrILsT",
+      "generatedAt": "2026-11-15T14:35:22+00:00"
+    },
+    "apt-09:ask:db0dd90fa75b9f34455b2dbed75bbfce1ce3d1210e3ed4cac1a84e2fa0c3d3eb": {
+      "listingId": "apt-09",
+      "question": "Куда выходят окна спальни?",
+      "sourcesDigest": "39e17326f081f5d9d82fa331c07b1988a2b6af51d815f9d922d53d1f5c14e1cc",
+      "sourceIds": [
+        "quiet-room"
+      ],
+      "model": "qwen3-4b-instruct-2507",
+      "completionId": "chatcmpl-TANCIvy2HJV2TloIETnrRgzhD0NHpaWx",
+      "generatedAt": "2026-11-15T14:35:22+00:00"
+    },
+    "apt-09:ask:79ec1aa5e08e85faa27886a0f1ff058d118b4c96630e73634e12508dc6605193": {
+      "listingId": "apt-09",
+      "question": "Есть ли закрытая велопарковка?",
+      "sourcesDigest": "640cac09bc733434648cd467c6629fdb66170eceefd0320b559e0193c53e3576",
+      "sourceIds": [
+        "bike-room"
+      ],
+      "model": "qwen3-4b-instruct-2507",
+      "completionId": "chatcmpl-6vmWWywWucZwTKFIB8Ij0WXrrjHwAJ0q",
+      "generatedAt": "2026-11-15T14:35:23+00:00"
+    },
+    "apt-09:ask:22fa6d20dc5b4c955a657d482541f76ecf33a7afd58197ca8cb8b263d2b0cfb1": {
+      "listingId": "apt-09",
+      "question": "Можно ли въехать с собакой?",
+      "sourcesDigest": "e038c817e93fdd00d6c9e00a4cd55eb6772c2a20188cabb9baf86e0b757cbc76",
+      "sourceIds": [],
+      "model": "qwen3-4b-instruct-2507",
+      "completionId": "chatcmpl-xlvTLjyYoXtdB3sL9HqyNTp1aIxRkv58",
+      "generatedAt": "2026-11-15T14:35:23+00:00"
+    },
+    "apt-10:overview": {
+      "listingId": "apt-10",
+      "question": null,
+      "sourcesDigest": "df3822f29850f2f7dfee0ebb00b052f1bbfe0fec2a8eef379918c9b9574614e8",
+      "sourceIds": [
+        "early-water",
+        "later-water"
+      ],
+      "model": "qwen3-4b-instruct-2507",
+      "completionId": "chatcmpl-vf0Qv8ls52YNGvEW4fiKXyEyFN7nebJo",
+      "generatedAt": "2026-11-15T14:35:24+00:00"
+    },
+    "apt-10:ask:da67fb659644b84cecf434a3d3ec32381f1536e518a82e35b658bd858e9b84fe": {
+      "listingId": "apt-10",
+      "question": "Что известно о горячей воде после ремонта?",
+      "sourcesDigest": "ad8662f7cf94ce1ec48c5403a93dcdaddd2112984770bb944a35332ba5c668c3",
+      "sourceIds": [
+        "later-water"
+      ],
+      "model": "qwen3-4b-instruct-2507",
+      "completionId": "chatcmpl-maO2aAVQmyfmNDni4FTXNPbzv5gCeu6r",
+      "generatedAt": "2026-11-15T14:35:25+00:00"
+    },
+    "apt-10:ask:df4b828842bff2f128ddad460568aa643483d311611ed2c899c82eba84b6625f": {
+      "listingId": "apt-10",
+      "question": "Открыта ли детская площадка?",
+      "sourcesDigest": "8bbb1063dd5ca90aefd0b46d7103278ad54a02236fbe652c69997cd7b59fcd65",
+      "sourceIds": [
+        "playground"
+      ],
+      "model": "qwen3-4b-instruct-2507",
+      "completionId": "chatcmpl-ZaOL3qSLw0W1tspx3kZeBda2KllkETIJ",
+      "generatedAt": "2026-11-15T14:35:26+00:00"
+    },
+    "apt-10:ask:933ae052620defa4de321299c27a9b9e51ce06c8da6d1e9765335eac4ef5c9e8": {
+      "listingId": "apt-10",
+      "question": "Включена ли коммуналка в цену?",
+      "sourcesDigest": "fb845884345e796f82fcde0ade572d871d1eb5d637d14b378dc2a262ecc3bd7a",
+      "sourceIds": [],
+      "model": "qwen3-4b-instruct-2507",
+      "completionId": "chatcmpl-txaV5MrWu9Mqu0gDIWEK6JnxWxflvTia",
+      "generatedAt": "2026-11-15T14:35:26+00:00"
+    },
+    "apt-11:overview": {
+      "listingId": "apt-11",
+      "question": null,
+      "sourcesDigest": "9d6a041c985a1d92fad13416fbac3a162d186855b03f6b5536dd28ab1f6667c5",
+      "sourceIds": [
+        "yard-unload"
+      ],
+      "model": "qwen3-4b-instruct-2507",
+      "completionId": "chatcmpl-QT8XaURfv2cK6UYfWdRrnoqAuHxaVGmN",
+      "generatedAt": "2026-11-15T14:35:27+00:00"
+    },
+    "apt-11:ask:ac9f56cf04009caddd2597816587ded7dd607898ea70c199284874a70f40dee8": {
+      "listingId": "apt-11",
+      "question": "Какой ширины проём грузового лифта?",
+      "sourcesDigest": "ac3921ae534566930475769090b9efa21fd8bd9a10e190b5790d8a6ae4924bfe",
+      "sourceIds": [
+        "wide-lift"
+      ],
+      "model": "qwen3-4b-instruct-2507",
+      "completionId": "chatcmpl-CjRaQHRlOtCsGbORFzRsbKMNbqcJ9PZh",
+      "generatedAt": "2026-11-15T14:35:28+00:00"
+    },
+    "apt-11:ask:9a9a02c8717ed3b268db50b40b2ae0f80474830e62288865ee9387d0ca6ae06f": {
+      "listingId": "apt-11",
+      "question": "Может ли машина для переезда подъехать к дому?",
+      "sourcesDigest": "5c6eb9ab05baf437927d7ed743757fc33c306213df36674956ef9ba4dbc8c4f5",
+      "sourceIds": [
+        "yard-unload"
+      ],
+      "model": "qwen3-4b-instruct-2507",
+      "completionId": "chatcmpl-52lqKXnRVG2FgDuE8FjDKkBtGZn0DVxR",
+      "generatedAt": "2026-11-15T14:35:29+00:00"
+    },
+    "apt-11:ask:56ace9c5637737f9a2b4d7eeca1e8482e9c7fc9200e7705bfc56de7117c4487b": {
+      "listingId": "apt-11",
+      "question": "Какова глубина кабины лифта?",
+      "sourcesDigest": "990c921282993786a9356826ea425877a74dd5619e9a74b350c3ebeb29bbcb2d",
+      "sourceIds": [],
+      "model": "qwen3-4b-instruct-2507",
+      "completionId": "chatcmpl-KCaHDWyG8yS54BuJ7eMYT07xC7TScRCC",
+      "generatedAt": "2026-11-15T14:35:29+00:00"
+    },
+    "apt-12:overview": {
+      "listingId": "apt-12",
+      "question": null,
+      "sourcesDigest": "240dc1d0332bb6efc508a2cfc2fea4d5b2dd9d3f0c937c6e12ced71113fa151f",
+      "sourceIds": [
+        "tram-noise",
+        "door-seal"
+      ],
+      "model": "qwen3-4b-instruct-2507",
+      "completionId": "chatcmpl-n4BPHxuxXJNVAihMZ1yDFvWm4QFI18I6",
+      "generatedAt": "2026-11-15T14:35:30+00:00"
+    },
+    "apt-12:ask:0d8e9b3f7f5e03e8e892aafd1edb9ec0c4c568616c23266f440d618af97428f8": {
+      "listingId": "apt-12",
+      "question": "Слышно ли трамвай с открытым окном?",
+      "sourcesDigest": "2565b1caca683096e9bb8244569e47631d0fbfb1e9c91cf3191b62ed57a0c519",
+      "sourceIds": [
+        "tram-noise"
+      ],
+      "model": "qwen3-4b-instruct-2507",
+      "completionId": "chatcmpl-LBOMV0ck3QwSvXBh49UIMEKZbOSgt3GV",
+      "generatedAt": "2026-11-15T14:35:31+00:00"
+    },
+    "apt-12:ask:aff92e9de2980e317aa245ff6787d77231aa5048cce0962c5a081af66da05cac": {
+      "listingId": "apt-12",
+      "question": "Убирают ли снег у подъезда?",
+      "sourcesDigest": "52146c02eed27e95c823ae9981675d9fe60266d299b7457f14749d3aebad84fb",
+      "sourceIds": [
+        "path-clean"
+      ],
+      "model": "qwen3-4b-instruct-2507",
+      "completionId": "chatcmpl-n1NLaPzmciTfoH9pzpdfKaEOmsGxc9hD",
+      "generatedAt": "2026-11-15T14:35:31+00:00"
+    },
+    "apt-12:ask:98feedc9859083945315960423487ffd4a959635605ca742b6efd9748ee13909": {
+      "listingId": "apt-12",
+      "question": "Есть ли грузовой лифт?",
+      "sourcesDigest": "f378f710b346a566ecb25c488dcd3c58d3de15f8ecaf23244b1081ad2900a027",
+      "sourceIds": [],
+      "model": "qwen3-4b-instruct-2507",
+      "completionId": "chatcmpl-v5vUQYMvoikjrPY7Rzy22omQct0GFp7b",
+      "generatedAt": "2026-11-15T14:35:32+00:00"
+    },
+    "apt-13:overview": {
+      "listingId": "apt-13",
+      "question": null,
+      "sourcesDigest": "4434886e6f38091d751ede2a72a1c2f27e0046120f5ddc8b9bef0d4182522fc1",
+      "sourceIds": [
+        "desk",
+        "yard-night"
+      ],
+      "model": "qwen3-4b-instruct-2507",
+      "completionId": "chatcmpl-10oiHAj9xkqUL4dNt0VNasKje2nnDvQ6",
+      "generatedAt": "2026-11-15T14:35:33+00:00"
+    },
+    "apt-13:ask:15b0a1ae96043d21452f8b2bf93c8e1ce3fd36d244a9513716ddbf015a5314e7": {
+      "listingId": "apt-13",
+      "question": "Есть ли розетки у рабочего места?",
+      "sourcesDigest": "ff32c219de15bae7e679ff4d7d23719cdfa0be2f3926fdcac613e379f6da2219",
+      "sourceIds": [
+        "desk"
+      ],
+      "model": "qwen3-4b-instruct-2507",
+      "completionId": "chatcmpl-ugSsFU3Wwhc59wMXYYFmKxpjdiYK6Rty",
+      "generatedAt": "2026-11-15T14:35:33+00:00"
+    },
+    "apt-13:ask:5145f815c50c4f9a38ab1f62f0b712eb8f8ee8dd98252fe4b6c18e71d467715d": {
+      "listingId": "apt-13",
+      "question": "Какая часть двора освещена вечером?",
+      "sourcesDigest": "cac629ac2f028e1deb0422f25555222070d586d55673b4e5d0edbeca9b9dcac2",
+      "sourceIds": [
+        "yard-night"
+      ],
+      "model": "qwen3-4b-instruct-2507",
+      "completionId": "chatcmpl-WgKxMP45ioHt5XlHJkSv1bysSGdEu9GT",
+      "generatedAt": "2026-11-15T14:35:34+00:00"
+    },
+    "apt-13:ask:db44d2d2f05b364b9524677ca21dcccfcc9322965b399587c85f95d58968c800": {
+      "listingId": "apt-13",
+      "question": "Доступен ли оптоволоконный интернет?",
+      "sourcesDigest": "643993bb246fd614c25f49d38d837b59326445a7531738fa1b1c0243cc5a6b60",
+      "sourceIds": [],
+      "model": "qwen3-4b-instruct-2507",
+      "completionId": "chatcmpl-x4H2R42X1IIVOVzW1caNo9laxHth1twB",
+      "generatedAt": "2026-11-15T14:35:34+00:00"
+    },
+    "apt-14:overview": {
+      "listingId": "apt-14",
+      "question": null,
+      "sourcesDigest": "ca5150bf2eece125df1f9dad4d783c5a82ccb765fa7f7f48f67e0db6139e83cf",
+      "sourceIds": [
+        "resident-noise",
+        "resident-quiet"
+      ],
+      "model": "qwen3-4b-instruct-2507",
+      "completionId": "chatcmpl-aQonQw0UvDiqLBOpcnsUmmML9LRifTIE",
+      "generatedAt": "2026-11-15T14:35:36+00:00"
+    },
+    "apt-14:ask:d81dbe016e938110b1a75ed557e10aee4d43db18bc6165dc608b577ca41d5071": {
+      "listingId": "apt-14",
+      "question": "Что пишут жильцы о шуме от кафе?",
+      "sourcesDigest": "38952b79da0f780d670be26a4efd0fdc5114c996b52181df8f1e3d0c0a1ea499",
+      "sourceIds": [
+        "resident-noise"
+      ],
+      "model": "qwen3-4b-instruct-2507",
+      "completionId": "chatcmpl-JWtHyw6IfvhUVGrlnOyQICXsWkHF3ew5",
+      "generatedAt": "2026-11-15T14:35:36+00:00"
+    },
+    "apt-14:ask:fff50ab31c83c5d0efa569b23e78985fa80a2e842aeb83754e69d63bf868e1c3": {
+      "listingId": "apt-14",
+      "question": "Как попасть во двор вечером?",
+      "sourcesDigest": "5d21c5c20855e4cd1851fe7f386c602eed758d880ecbb78d23059f18a9ee17e8",
+      "sourceIds": [
+        "yard-gate"
+      ],
+      "model": "qwen3-4b-instruct-2507",
+      "completionId": "chatcmpl-LkV39fY8ujSz79uOFYefcXuDWrPmTgQG",
+      "generatedAt": "2026-11-15T14:35:37+00:00"
+    },
+    "apt-14:ask:6d26b49354a90dfe4c4bdfc544542825e513de9f98e1552c14b183b5ea17ea85": {
+      "listingId": "apt-14",
+      "question": "Можно ли установить кондиционер?",
+      "sourcesDigest": "8ac229af7a69f7519b237c12e590c32fcc7eaccb669894e2922ef818a9140e78",
+      "sourceIds": [],
+      "model": "qwen3-4b-instruct-2507",
+      "completionId": "chatcmpl-Cp1Khjx0mj0VSbbZescB4gafzOwlmu9W",
+      "generatedAt": "2026-11-15T14:35:37+00:00"
+    }
+  }
+}

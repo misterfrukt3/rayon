@@ -1,0 +1,170 @@
+{
+  "apt-01" : [
+    {
+      "alt" : "Жилая комната",
+      "url" : "/assets/listing-photos/apt-01/01.jpg"
+    },
+    {
+      "alt" : "Кухня",
+      "url" : "/assets/listing-photos/apt-01/02.jpg"
+    },
+    {
+      "alt" : "Санузел",
+      "url" : "/assets/listing-photos/apt-01/03.jpg"
+    }
+  ],
+  "apt-02" : [
+    {
+      "alt" : "Жилая комната",
+      "url" : "/assets/listing-photos/apt-02/01.jpg"
+    },
+    {
+      "alt" : "Кухня",
+      "url" : "/assets/listing-photos/apt-02/02.jpg"
+    },
+    {
+      "alt" : "Санузел",
+      "url" : "/assets/listing-photos/apt-02/03.jpg"
+    }
+  ],
+  "apt-03" : [
+    {
+      "alt" : "Жилая комната",
+      "url" : "/assets/listing-photos/apt-03/01.jpg"
+    },
+    {
+      "alt" : "Кухня",
+      "url" : "/assets/listing-photos/apt-03/02.jpg"
+    },
+    {
+      "alt" : "Санузел",
+      "url" : "/assets/listing-photos/apt-03/03.jpg"
+    }
+  ],
+  "apt-04" : [
+    {
+      "alt" : "Жилая комната",
+      "url" : "/assets/listing-photos/apt-04/01.jpg"
+    },
+    {
+      "alt" : "Кухня",
+      "url" : "/assets/listing-photos/apt-04/02.jpg"
+    },
+    {
+      "alt" : "Санузел",
+      "url" : "/assets/listing-photos/apt-04/03.jpg"
+    }
+  ],
+  "apt-07" : [
+    {
+      "alt" : "Жилая комната",
+      "url" : "/assets/listing-photos/apt-07/01.jpg"
+    },
+    {
+      "alt" : "Кухня",
+      "url" : "/assets/listing-photos/apt-07/02.jpg"
+    },
+    {
+      "alt" : "Санузел",
+      "url" : "/assets/listing-photos/apt-07/03.jpg"
+    }
+  ],
+  "apt-08" : [
+    {
+      "alt" : "Жилая комната",
+      "url" : "/assets/listing-photos/apt-08/01.jpg"
+    },
+    {
+      "alt" : "Кухня",
+      "url" : "/assets/listing-photos/apt-08/02.jpg"
+    },
+    {
+      "alt" : "Санузел",
+      "url" : "/assets/listing-photos/apt-08/03.jpg"
+    }
+  ],
+  "apt-09" : [
+    {
+      "alt" : "Жилая комната",
+      "url" : "/assets/listing-photos/apt-09/01.jpg"
+    },
+    {
+      "alt" : "Кухня",
+      "url" : "/assets/listing-photos/apt-09/02.jpg"
+    },
+    {
+      "alt" : "Санузел",
+      "url" : "/assets/listing-photos/apt-09/03.jpg"
+    }
+  ],
+  "apt-10" : [
+    {
+      "alt" : "Жилая комната",
+      "url" : "/assets/listing-photos/apt-10/01.jpg"
+    },
+    {
+      "alt" : "Кухня",
+      "url" : "/assets/listing-photos/apt-10/02.jpg"
+    },
+    {
+      "alt" : "Санузел",
+      "url" : "/assets/listing-photos/apt-10/03.jpg"
+    }
+  ],
+  "apt-11" : [
+    {
+      "alt" : "Жилая комната",
+      "url" : "/assets/listing-photos/apt-11/01.jpg"
+    },
+    {
+      "alt" : "Кухня",
+      "url" : "/assets/listing-photos/apt-11/02.jpg"
+    },
+    {
+      "alt" : "Санузел",
+      "url" : "/assets/listing-photos/apt-11/03.jpg"
+    }
+  ],
+  "apt-12" : [
+    {
+      "alt" : "Жилая комната",
+      "url" : "/assets/listing-photos/apt-12/01.jpg"
+    },
+    {
+      "alt" : "Кухня",
+      "url" : "/assets/listing-photos/apt-12/02.jpg"
+    },
+    {
+      "alt" : "Санузел",
+      "url" : "/assets/listing-photos/apt-12/03.jpg"
+    }
+  ],
+  "apt-13" : [
+    {
+      "alt" : "Жилая комната",
+      "url" : "/assets/listing-photos/apt-13/01.jpg"
+    },
+    {
+      "alt" : "Кухня",
+      "url" : "/assets/listing-photos/apt-13/02.jpg"
+    },
+    {
+      "alt" : "Санузел",
+      "url" : "/assets/listing-photos/apt-13/03.jpg"
+    }
+  ],
+  "apt-14" : [
+    {
+      "alt" : "Жилая комната",
+      "url" : "/assets/listing-photos/apt-14/01.jpg"
+    },
+    {
+      "alt" : "Кухня",
+      "url" : "/assets/listing-photos/apt-14/02.jpg"
+    },
+    {
+      "alt" : "Санузел",
+      "url" : "/assets/listing-photos/apt-14/03.jpg"
+    }
+  ]
+}

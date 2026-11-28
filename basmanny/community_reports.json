@@ -1,0 +1,343 @@
+[
+  {
+    "id": "community-basmanny-9170",
+    "district": "Басманный район",
+    "addresses": [
+      "Москва, Госпитальный Вал ул., д. 3, корп. 4"
+    ],
+    "sourceType": "community_publication",
+    "sourceTitle": "Басманное самоуправление — наблюдения при обходе",
+    "sourceDate": "2025-07-30",
+    "dateKind": "publication",
+    "sourceUrl": "https://t.me/basmannoesamoupravlenie/9170",
+    "text": "После обхода 28 июля 2025 года авторы сообщили о замечаниях к уборке двора и контейнерной площадки, сухих ветвях и изношенном оборудовании детской площадки."
+  },
+  {
+    "id": "community-basmanny-9247",
+    "district": "Басманный район",
+    "addresses": [
+      "Москва, Старая Басманная ул., д. 33"
+    ],
+    "sourceType": "community_publication",
+    "sourceTitle": "Басманное самоуправление — наблюдения при обходе",
+    "sourceDate": "2025-08-04",
+    "dateKind": "publication",
+    "sourceUrl": "https://t.me/basmannoesamoupravlenie/9247",
+    "text": "При обходе 29 июля 2025 года участники отметили выметенные дорожки и ухоженные цветники. Были замечания к промывке двора."
+  },
+  {
+    "id": "community-basmanny-9261",
+    "district": "Басманный район",
+    "addresses": [
+      "Москва, Новая Басманная ул., д. 28, стр. 1"
+    ],
+    "sourceType": "community_publication",
+    "sourceTitle": "Басманное самоуправление — наблюдения при обходе",
+    "sourceDate": "2025-08-05",
+    "dateKind": "publication",
+    "sourceUrl": "https://t.me/basmannoesamoupravlenie/9261",
+    "text": "При обходе 29 июля 2025 года участники отметили убранные дорожки и цветники. Замечания касались состояния мусорных контейнеров."
+  },
+  {
+    "id": "community-basmanny-9274",
+    "district": "Басманный район",
+    "addresses": [
+      "Москва, Земляной Вал ул., д. 23, стр. 1",
+      "Москва, Земляной Вал ул., д. 25",
+      "Москва, Земляной Вал ул., д. 27, стр. 1",
+      "Москва, Земляной Вал ул., д. 27, стр. 2"
+    ],
+    "sourceType": "community_publication",
+    "sourceTitle": "Басманное самоуправление — наблюдения при обходе",
+    "sourceDate": "2025-08-06",
+    "dateKind": "publication",
+    "sourceUrl": "https://t.me/basmannoesamoupravlenie/9274",
+    "text": "В публикации об обходе 30 июля 2025 года авторы сообщили, что въезд во двор открывали картами и пультами. Участники отмечали износ деревянных элементов детской площадки."
+  },
+  {
+    "id": "community-basmanny-9301",
+    "district": "Басманный район",
+    "addresses": [
+      "Москва, Садовая-Черногрязская ул., д. 5/9"
+    ],
+    "sourceType": "community_publication",
+    "sourceTitle": "Басманное самоуправление — наблюдения при обходе",
+    "sourceDate": "2025-08-08",
+    "dateKind": "publication",
+    "sourceUrl": "https://t.me/basmannoesamoupravlenie/9301",
+    "text": "По отчёту об обходе 30 июля 2025 года, у дома осмотрели недавно отремонтированную детскую площадку и цветники."
+  },
+  {
+    "id": "community-basmanny-9319",
+    "district": "Басманный район",
+    "addresses": [
+      "Москва, Доброслободская ул., д. 16, корп. 1"
+    ],
+    "sourceType": "community_publication",
+    "sourceTitle": "Басманное самоуправление — наблюдения при обходе",
+    "sourceDate": "2025-08-09",
+    "dateKind": "publication",
+    "sourceUrl": "https://t.me/basmannoesamoupravlenie/9319",
+    "text": "На обходе 31 июля 2025 года участники отметили замечания к уборке двора и детской площадки. Жители просили о благоустройстве площадки."
+  },
+  {
+    "id": "community-basmanny-9377",
+    "district": "Басманный район",
+    "addresses": [
+      "Москва, Старокирочный пер., д. 14"
+    ],
+    "sourceType": "community_publication",
+    "sourceTitle": "Басманное самоуправление — наблюдения при обходе",
+    "sourceDate": "2025-08-11",
+    "dateKind": "publication",
+    "sourceUrl": "https://t.me/basmannoesamoupravlenie/9377",
+    "text": "На обходе 31 июля 2025 года участники отметили мусор во дворе, переполненные урны и замечания к уборке детской площадки."
+  },
+  {
+    "id": "community-basmanny-11932",
+    "district": "Басманный район",
+    "addresses": [
+      "Москва, Бакунинская ул., д. 23/41"
+    ],
+    "sourceType": "community_publication",
+    "sourceTitle": "Басманное самоуправление — наблюдения при обходе",
+    "sourceDate": "2026-08-25",
+    "dateKind": "publication",
+    "sourceUrl": "https://t.me/basmannoesamoupravlenie/11932",
+    "text": "В публикации от 25 августа 2026 года авторы сообщили о мусоре во дворе и повреждении резинового покрытия детской площадки."
+  },
+  {
+    "id": "bauman-58a-heating",
+    "district": "Басманный район",
+    "reportScope": "address",
+    "reportKind": "complaint",
+    "sourceType": "community_publication",
+    "sourceTitle": "MSK1.RU — сообщения жильцов",
+    "sourceUrl": "https://msk1.ru/text/gorod/2024/01/17/73128035/",
+    "sourceDate": "2024-01-17",
+    "dateKind": "publication",
+    "text": "Жильцы жаловались на промерзание стен, конденсат и плесень в квартирах. По их словам, повторная герметизация межпанельных швов к январю 2024 года проблему не решила.",
+    "address": "Москва, Бауманская улица, 58А"
+  },
+  {
+    "id": "kolpachny-6s4-elevator",
+    "district": "Басманный район",
+    "reportScope": "address",
+    "reportKind": "complaint",
+    "sourceType": "community_publication",
+    "sourceTitle": "ЦИПКР — пересказ публикации «Басманный 24/7»",
+    "sourceUrl": "https://cipkr.ru/2026/10/08/monitoring-intsidentov-zhkh-v-rossii-25-sentyabrya-01-oktyabrya-2026-goda/",
+    "sourceDate": "2026-10-08",
+    "dateKind": "publication",
+    "text": "В сообщении от 28 сентября 2026 года говорилось о повторных поломках пассажирского лифта во втором подъезде.",
+    "address": "Москва, Колпачный переулок, 6, стр. 4"
+  },
+  {
+    "id": "borovaya-10k2-vk-elevator",
+    "district": "район Лефортово",
+    "reportScope": "address",
+    "reportKind": "complaint",
+    "sourceType": "community_publication",
+    "sourceTitle": "Московская газета — жалоба жильца во ВКонтакте",
+    "sourceUrl": "https://mskgazeta.ru/obshchestvo/zhiteli-rajona-lefortovo-ne-mogut-popast-domoj-bez-travm-9628.html",
+    "sourceDate": "2022-02-05",
+    "dateKind": "publication",
+    "text": "В 2022 году житель сообщал, что лифты застревали, некоторые кнопки не работали, а двери периодически не закрывались.",
+    "address": "Москва, Боровая улица, 10, корп. 2",
+    "originalUrl": "https://vk.com/wall-71385713_92036"
+  },
+  {
+    "id": "sokolniki-9-vk-couriers",
+    "district": "район Сокольники",
+    "reportScope": "address",
+    "reportKind": "complaint",
+    "sourceType": "community_publication",
+    "sourceTitle": "Совет муниципальных образований Москвы — обращение жителей",
+    "sourceUrl": "https://www.amom.ru/news/2026/09/deputatyi-sokolnikov-otkliknulis-na-prosbu-zhitelej-navesti-poryadok-u-doma-na-sokolnicheskoj-ploshhadi.html",
+    "sourceDate": "2026-09-10",
+    "dateKind": "publication",
+    "text": "Инициативная группа пожаловалась, что у дома скапливаются транспорт курьеров и мусор. По словам жителей, это затрудняло проход к входам в магазины.",
+    "address": "Москва, Сокольническая площадь, 9",
+    "originalUrl": "https://vk.ru/wall431439125_3434"
+  },
+  {
+    "id": "lesnoryadskaya-9-water",
+    "district": "Красносельский район",
+    "reportScope": "address",
+    "reportKind": "complaint",
+    "sourceType": "community_publication",
+    "sourceTitle": "MSK1.RU — сообщения жителей",
+    "sourceUrl": "https://msk1.ru/text/gorod/2024/08/12/73938200/",
+    "sourceDate": "2024-08-12",
+    "dateKind": "publication",
+    "text": "В августе 2024 года местная жительница сообщила о повторяющихся проблемах с цветом и качеством горячей воды и о жалобах жильцов.",
+    "address": "Москва, Леснорядская улица, 9"
+  },
+  {
+    "id": "krasnoselsky-2024-courts",
+    "district": "Красносельский район",
+    "reportScope": "district",
+    "reportKind": "complaint",
+    "sourceType": "community_publication",
+    "sourceTitle": "MSK1.RU — разговоры с жителями района",
+    "sourceUrl": "https://msk1.ru/text/gorod/2024/08/12/73938200/",
+    "sourceDate": "2024-08-12",
+    "dateKind": "publication",
+    "text": "Жительница в интервью пожаловалась на мусор и нерегулярную уборку урн во дворах. В публикации речь идёт о её опыте жизни в районе."
+  },
+  {
+    "id": "lefortovo-2025-works",
+    "district": "район Лефортово",
+    "reportScope": "district",
+    "reportKind": "complaint",
+    "sourceType": "community_publication",
+    "sourceTitle": "MSK1.RU — интервью с жителями и депутатом",
+    "sourceUrl": "https://msk1.ru/text/gorod/2025/11/05/76089854/",
+    "sourceDate": "2025-11-05",
+    "dateKind": "publication",
+    "text": "В ноябре 2025 года муниципальный депутат рассказал о жалобах жителей на затянувшиеся работы на Красноказарменной, Солдатской и Авиамоторной улицах."
+  },
+  {
+    "id": "krasnokaz-14ak2-lifts",
+    "district": "район Лефортово",
+    "reportScope": "address",
+    "reportKind": "complaint",
+    "sourceType": "community_publication",
+    "sourceTitle": "OtzyvRU — отзыв пользователя",
+    "sourceUrl": "https://www.otzyvru.com/gk-pik/review-977125",
+    "sourceDate": "2021-06-26",
+    "dateKind": "publication",
+    "text": "Автор отзыва писал о повторяющихся поломках лифтов и сложностях с доступом к парковке. Отзыв опубликован в 2021 году.",
+    "addresses": [
+      "Москва, Красноказарменная улица, 14А, корп. 2"
+    ]
+  },
+  {
+    "id": "bakuninskaya-parking-2026",
+    "district": "Басманный район",
+    "reportScope": "address",
+    "reportKind": "complaint",
+    "sourceType": "community_publication",
+    "sourceTitle": "Новострой-М — отзыв пользователя о доме",
+    "sourceUrl": "https://www.novostroy-m.ru/dom/ul-bakuninskaya-43-55",
+    "sourceDate": "2026-03-27",
+    "dateKind": "publication",
+    "text": "В отзыве от марта 2026 года пользователь пожаловался, что во дворе сложно найти свободное парковочное место.",
+    "addresses": [
+      "Москва, Бакунинская улица, 43-55"
+    ]
+  },
+  {
+    "id": "basmanny-5-noise-review",
+    "district": "Красносельский район",
+    "reportScope": "address",
+    "reportKind": "complaint",
+    "sourceType": "community_publication",
+    "sourceTitle": "Яндекс Карты — отзыв пользователя",
+    "sourceUrl": "https://yandex.com/maps/org/klubny_dom_basmanny_5/161921061389/reviews/",
+    "sourceDate": "2022-05-08",
+    "dateKind": "publication",
+    "text": "Автор, представившийся арендатором, писал, что слышал разговоры соседей и видел строительный мусор во дворе. Отзыв относится к 2022 году.",
+    "addresses": [
+      "Москва, Басманный переулок, 5"
+    ]
+  },
+  {
+    "id": "sheremetevskaya-yard-2026",
+    "district": "район Марьина Роща",
+    "reportScope": "address",
+    "reportKind": "complaint",
+    "sourceType": "community_publication",
+    "sourceTitle": "Марьина Роща — обращение жителей на обходе",
+    "sourceUrl": "https://gazeta-marina-roscha.ru/glava-upravy-marinoj-roshhi-provela-obhod-na-sheremetevskoj-ulitse/",
+    "sourceDate": "2026-05-29",
+    "dateKind": "publication",
+    "text": "На обходе жители просили отремонтировать дворовое покрытие. Они сообщали о просевших участках и трещинах в плитке.",
+    "addresses": [
+      "Москва, Шереметьевская улица, 13, корп. 1",
+      "Москва, Шереметьевская улица, 15, корп. 2",
+      "Москва, 2-я улица Марьиной Рощи, 3"
+    ]
+  },
+  {
+    "id": "oktyabrskaya-38k4-lift",
+    "district": "район Марьина Роща",
+    "reportScope": "address",
+    "reportKind": "complaint",
+    "sourceType": "community_publication",
+    "sourceTitle": "Звёздный бульвар — интервью с жителем и ответ службы",
+    "sourceUrl": "https://zbulvar.ru/wp-content/uploads/2024/09/ZB_32_2024.pdf#page=8",
+    "sourceDate": null,
+    "dateKind": null,
+    "text": "В сентябре 2024 года житель сообщил, что в пятом подъезде около двух лет не работал лифт. Обслуживающая организация подтвердила, что его отключили после повреждения фасада.",
+    "addresses": [
+      "Москва, Октябрьская улица, 38, корп. 4"
+    ]
+  },
+  {
+    "id": "bolshaya-cherkizovskaya-5k1-lift",
+    "district": "район Преображенское",
+    "reportScope": "address",
+    "reportKind": "complaint",
+    "sourceType": "community_publication",
+    "sourceTitle": "Восточный округ — обращение жильца и ответ управляющей организации",
+    "sourceUrl": "https://newsvostok.ru/wp-content/uploads/2023/05/Vostok_16_2023.pdf#page=7",
+    "sourceDate": null,
+    "dateKind": null,
+    "text": "В мае 2023 года жилец сообщил об остановке лифта. Управляющая организация ответила, что заменила мотор и восстановила работу лифта.",
+    "addresses": [
+      "Москва, Большая Черкизовская улица, 5, корп. 1"
+    ]
+  },
+  {
+    "id": "lesnaya-45-courtyard",
+    "district": "Тверской район",
+    "address": "Москва, Лесная улица, 45",
+    "reportScope": "address",
+    "reportKind": "complaint",
+    "sourceType": "community_publication",
+    "sourceTitle": "Московская газета — интервью с жительницей",
+    "sourceUrl": "https://mskgazeta.ru/obshchestvo/marginaly-derzhat-v-strahe-zhitelej-tverskogo-rajona-14927.html",
+    "sourceDate": "2025-05-22",
+    "dateKind": "publication",
+    "text": "В мае 2025 года жительница пожаловалась на мусор и неприятный запах во дворе. По её словам, посторонние заходили и в подъезды."
+  },
+  {
+    "id": "sokolinaya-gora-2024-waste",
+    "district": "район Соколиная Гора",
+    "reportScope": "district",
+    "reportKind": "complaint",
+    "sourceType": "community_publication",
+    "sourceTitle": "MSK1.RU — жалобы жителей Соколиной Горы",
+    "sourceUrl": "https://msk1.ru/text/gorod/2024/05/28/73626170/",
+    "sourceDate": "2024-05-28",
+    "dateKind": "publication",
+    "text": "В публикации 2024 года описаны жалобы жителей на слабое освещение улиц и проблемы с вывозом мусора. Конкретный дом для этих жалоб в статье не назван."
+  },
+  {
+    "id": "trifonovskaya-55-hot-water",
+    "district": "Мещанский район",
+    "address": "Москва, Трифоновская улица, 55",
+    "reportScope": "address",
+    "reportKind": "complaint",
+    "sourceType": "community_publication",
+    "sourceTitle": "Московские ведомости — интервью с жительницей",
+    "sourceUrl": "https://mosvedomosti.ru/2021/12/31/жители-мещанского-района-рассказали/",
+    "sourceDate": "2021-12-31",
+    "dateKind": "publication",
+    "text": "В декабре 2021 года жительница сообщила, что горячая вода в доме уже несколько лет бывает ржавого цвета, чаще по утрам."
+  },
+  {
+    "id": "bolshaya-andronyevskaya-20-roadworks",
+    "district": "Таганский район",
+    "address": "Москва, Большая Андроньевская улица, 20",
+    "reportScope": "address",
+    "reportKind": "complaint",
+    "sourceType": "community_publication",
+    "sourceTitle": "Осторожно, Москва — обращение жителей",
+    "sourceUrl": "https://t.me/ostorozhno_moskva/35899",
+    "sourceDate": "2026-09-13",
+    "dateKind": "publication",
+    "text": "В сентябре 2026 года жители пожаловались на шум от дорожных работ рядом с домом. По их словам, бригады работали с 23 часов до раннего утра, в том числе по выходным."
+  }
+]

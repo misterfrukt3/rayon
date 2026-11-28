@@ -1,0 +1,365 @@
+[
+  {
+    "id": "krasnoselskiy-district-streets",
+    "district": "Красносельский район",
+    "scope": "area",
+    "kind": "district_works",
+    "sourceType": "local_publication",
+    "sourceTitle": "Сайт Мэра Москвы — благоустройство Красносельского района",
+    "sourceDate": "2026-11-15",
+    "dateKind": "checked",
+    "sourceUrl": "https://www.sobyanin.ru/districts/krasnoselskiy",
+    "demo": false,
+    "text": "Город сообщает о завершённом благоустройстве Новорязанской и Ольховской улиц, а также нескольких переулков и тупиков Красносельского района. На обновлённых улицах установили освещение и устроили газоны."
+  },
+  {
+    "id": "krasnoselskiy-district-schools",
+    "district": "Красносельский район",
+    "scope": "area",
+    "kind": "district",
+    "sourceType": "local_publication",
+    "sourceTitle": "Сайт Мэра Москвы — социальная инфраструктура Красносельского района",
+    "sourceDate": "2026-11-15",
+    "dateKind": "checked",
+    "sourceUrl": "https://www.sobyanin.ru/districts/krasnoselskiy",
+    "demo": false,
+    "text": "В профиле Красносельского района сообщается, что город благоустроил территории шести школ и пяти детских садов."
+  },
+  {
+    "id": "krasnoselskiy-tram-city-diameter",
+    "district": "Красносельский район",
+    "scope": "area",
+    "kind": "transport",
+    "sourceType": "local_publication",
+    "sourceTitle": "Московский транспорт — первый трамвайный диаметр",
+    "sourceDate": "2025-12-14",
+    "dateKind": "publication",
+    "sourceUrl": "https://transport.mos.ru/mostrans/all_news/127627",
+    "demo": false,
+    "text": "Первый московский трамвайный диаметр Т1 проходит у площади Трёх Вокзалов.",
+    "location": {
+      "lat": 55.7754616,
+      "lon": 37.6563076,
+      "radiusMeters": 1000
+    },
+    "locationSourceUrl": "https://www.openstreetmap.org/node/387747233"
+  },
+  {
+    "id": "krasnoselskiy-vokzaly",
+    "district": "Красносельский район",
+    "scope": "area",
+    "kind": "transport",
+    "sourceType": "local_publication",
+    "sourceTitle": "Сайт Мэра Москвы — городской вокзал Площадь Трёх Вокзалов",
+    "sourceDate": "2026-11-15",
+    "dateKind": "checked",
+    "sourceUrl": "https://www.sobyanin.ru/districts/krasnoselskiy",
+    "demo": false,
+    "text": "После реконструкции на Площади Трёх Вокзалов открыли городской вокзал с платформами МЦД-2 и МЦД-4.",
+    "location": {
+      "lat": 55.7762216,
+      "lon": 37.651616,
+      "radiusMeters": 1250
+    },
+    "locationSourceUrl": "https://www.openstreetmap.org/node/6986103158"
+  },
+  {
+    "id": "krasnoselskiy-tram-krasnoselskaya",
+    "district": "Красносельский район",
+    "scope": "area",
+    "kind": "transport",
+    "sourceType": "local_publication",
+    "sourceTitle": "Сайт Мэра Москвы — транспорт Красносельского района",
+    "sourceDate": "2026-11-15",
+    "dateKind": "checked",
+    "sourceUrl": "https://www.sobyanin.ru/districts/krasnoselskiy",
+    "demo": false,
+    "text": "В городском профиле района сообщается о восстановлении трамвайного движения между метро «Преображенская площадь» и «Красносельская».",
+    "location": {
+      "lat": 55.7791382,
+      "lon": 37.6654331,
+      "radiusMeters": 1050
+    },
+    "locationSourceUrl": "https://www.openstreetmap.org/way/481040044"
+  },
+  {
+    "id": "krasnoselskiy-panteleevskaya-park",
+    "district": "Красносельский район",
+    "scope": "area",
+    "kind": "park",
+    "sourceType": "local_publication",
+    "sourceTitle": "Сайт Мэра Москвы — сквер у Пантелеевской улицы",
+    "sourceDate": "2026-11-15",
+    "dateKind": "checked",
+    "sourceUrl": "https://www.sobyanin.ru/districts/krasnoselskiy",
+    "demo": false,
+    "text": "Между Каланчёвской и Пантелеевской улицами обустроили сквер. Город сообщает о детских площадках, уличных тренажёрах и небольшом футбольном поле.",
+    "location": {
+      "lat": 55.7843478,
+      "lon": 37.6430854,
+      "radiusMeters": 800
+    },
+    "locationSourceUrl": "https://www.openstreetmap.org/way/1244771454"
+  },
+  {
+    "id": "krasnoselskiy-sretenskiy-boulevard",
+    "district": "Красносельский район",
+    "scope": "area",
+    "kind": "park",
+    "sourceType": "local_publication",
+    "sourceTitle": "Сайт Мэра Москвы — пешеходные зоны Красносельского района",
+    "sourceDate": "2026-11-15",
+    "dateKind": "checked",
+    "sourceUrl": "https://www.sobyanin.ru/districts/krasnoselskiy",
+    "demo": false,
+    "text": "На Сретенском бульваре и Мясницкой улице обновили тротуары, озеленение и освещение. Велодорожки на этом участке входят в маршрут по Бульварному кольцу.",
+    "location": {
+      "lat": 55.7662977,
+      "lon": 37.63586,
+      "radiusMeters": 850
+    },
+    "locationSourceUrl": "https://www.openstreetmap.org/way/9562620"
+  },
+  {
+    "id": "lefortovo-district-parks",
+    "district": "район Лефортово",
+    "scope": "area",
+    "kind": "district_works",
+    "sourceType": "local_publication",
+    "sourceTitle": "Сайт Мэра Москвы — итоги благоустройства в ЮВАО",
+    "sourceDate": "2025-12-08",
+    "dateKind": "publication",
+    "sourceUrl": "https://www.sobyanin.ru/itogi-blagoustroistva-2025-yugo-vostochnyi-okrug",
+    "demo": false,
+    "text": "В 2025 году в районе Лефортово благоустроили несколько общественных пространств, включая парк Казачьей славы, Госпитальный сквер и сквер на Красноказарменной площади."
+  },
+  {
+    "id": "lefortovo-district-metro",
+    "district": "район Лефортово",
+    "scope": "area",
+    "kind": "transport",
+    "sourceType": "local_publication",
+    "sourceTitle": "Сайт Мэра Москвы — транспорт района Лефортово",
+    "sourceDate": "2026-11-15",
+    "dateKind": "checked",
+    "sourceUrl": "https://www.sobyanin.ru/districts/lefortovo",
+    "demo": false,
+    "text": "В районе Лефортово работают две станции Большой кольцевой линии — «Лефортово» и «Авиамоторная»."
+  },
+  {
+    "id": "lefortovo-kazachya-slava",
+    "district": "район Лефортово",
+    "scope": "area",
+    "kind": "park",
+    "sourceType": "local_publication",
+    "sourceTitle": "Сайт Мэра Москвы — благоустройство парка Казачьей славы",
+    "sourceDate": "2025-12-08",
+    "dateKind": "publication",
+    "sourceUrl": "https://www.sobyanin.ru/itogi-blagoustroistva-2025-yugo-vostochnyi-okrug",
+    "demo": false,
+    "text": "В 2025 году в парке Казачьей славы обновили дорожки и освещение, оборудовали детскую площадку и зону с уличными тренажёрами.",
+    "location": {
+      "lat": 55.7581019,
+      "lon": 37.6939974,
+      "radiusMeters": 900
+    },
+    "locationSourceUrl": "https://www.openstreetmap.org/relation/8478776"
+  },
+  {
+    "id": "lefortovo-krasnokazarmennaya-park",
+    "district": "район Лефортово",
+    "scope": "area",
+    "kind": "park",
+    "sourceType": "local_publication",
+    "sourceTitle": "Сайт Мэра Москвы — благоустройство Красноказарменной площади",
+    "sourceDate": "2025-12-08",
+    "dateKind": "publication",
+    "sourceUrl": "https://www.sobyanin.ru/itogi-blagoustroistva-2025-yugo-vostochnyi-okrug",
+    "demo": false,
+    "text": "В сквере на Красноказарменной площади в 2025 году обновили покрытие дорожек и освещение, установили скамейки и парковые качели.",
+    "location": {
+      "lat": 55.7593825,
+      "lon": 37.6857609,
+      "radiusMeters": 850
+    },
+    "locationSourceUrl": "https://www.openstreetmap.org/node/7730569206"
+  },
+  {
+    "id": "lefortovo-lefortovskiy-park",
+    "district": "район Лефортово",
+    "scope": "area",
+    "kind": "park",
+    "sourceType": "local_publication",
+    "sourceTitle": "Сад имени Баумана — режим работы Лефортовского парка",
+    "sourceDate": "2026-11-15",
+    "dateKind": "checked",
+    "sourceUrl": "https://sadbaumana.ru/contacts",
+    "demo": false,
+    "text": "Лефортовский парк расположен у Яузы в районе Лефортово. Администрация указывает режим работы с 05:00 до 24:00.",
+    "location": {
+      "lat": 55.7651816,
+      "lon": 37.6899722,
+      "radiusMeters": 1150
+    },
+    "locationSourceUrl": "https://www.openstreetmap.org/relation/3944428"
+  },
+  {
+    "id": "lefortovo-tram-at-station",
+    "district": "район Лефортово",
+    "scope": "area",
+    "kind": "transport",
+    "sourceType": "local_publication",
+    "sourceTitle": "Московский транспорт — трамвай рядом с метро «Лефортово»",
+    "sourceDate": "2024-02-16",
+    "dateKind": "publication",
+    "sourceUrl": "https://transport.mos.ru/mostrans/all_news/118541",
+    "demo": false,
+    "text": "В 2023 году трамвайные остановки у станции «Лефортово» Большой кольцевой линии перенесли ближе к входу в метро.",
+    "location": {
+      "lat": 55.7635726,
+      "lon": 37.705844,
+      "radiusMeters": 1100
+    },
+    "locationSourceUrl": "https://www.openstreetmap.org/node/3959113622"
+  },
+  {
+    "id": "lefortovo-aviamotornaya-transfer",
+    "district": "район Лефортово",
+    "scope": "area",
+    "kind": "transport",
+    "sourceType": "local_publication",
+    "sourceTitle": "Сайт Мэра Москвы — пересадка на «Авиамоторной»",
+    "sourceDate": "2026-11-15",
+    "dateKind": "checked",
+    "sourceUrl": "https://www.sobyanin.ru/districts/lefortovo",
+    "demo": false,
+    "text": "Станции «Авиамоторная» Большой кольцевой и Калининской линий соединяет подземный переход длиной 110 метров.",
+    "location": {
+      "lat": 55.7525349,
+      "lon": 37.7200631,
+      "radiusMeters": 1250
+    },
+    "locationSourceUrl": "https://www.openstreetmap.org/node/276191013"
+  },
+  {
+    "id": "sokolniki-district-streets",
+    "district": "район Сокольники",
+    "scope": "area",
+    "kind": "district_works",
+    "sourceType": "local_publication",
+    "sourceTitle": "Сайт Мэра Москвы — городская среда района Сокольники",
+    "sourceDate": "2026-11-15",
+    "dateKind": "checked",
+    "sourceUrl": "https://www.sobyanin.ru/districts/sokolniki",
+    "demo": false,
+    "text": "Город сообщает о благоустройстве улиц Стромынки, Русаковской и Сокольнического Вала, а также ряда других улиц и переулков района Сокольники."
+  },
+  {
+    "id": "sokolniki-district-dvor-program",
+    "district": "район Сокольники",
+    "scope": "area",
+    "kind": "district_works",
+    "sourceType": "local_publication",
+    "sourceTitle": "Сайт Мэра Москвы — дворовая программа района Сокольники",
+    "sourceDate": "2026-11-15",
+    "dateKind": "checked",
+    "sourceUrl": "https://www.sobyanin.ru/districts/sokolniki",
+    "demo": false,
+    "text": "В профиле района Сокольники сообщается о 23 дворовых территориях, обновлённых по программе «Мой район»."
+  },
+  {
+    "id": "sokolniki-station",
+    "district": "район Сокольники",
+    "scope": "area",
+    "kind": "transport",
+    "sourceType": "local_publication",
+    "sourceTitle": "Сайт Мэра Москвы — станция БКЛ «Сокольники»",
+    "sourceDate": "2026-11-15",
+    "dateKind": "checked",
+    "sourceUrl": "https://www.sobyanin.ru/districts/sokolniki",
+    "demo": false,
+    "text": "Станция «Сокольники» Большой кольцевой линии открылась 1 марта 2023 года. С неё можно пересесть на одноимённую станцию Сокольнической линии.",
+    "location": {
+      "lat": 55.7918274,
+      "lon": 37.6795166,
+      "radiusMeters": 1300
+    },
+    "locationSourceUrl": "https://www.openstreetmap.org/way/1170520080"
+  },
+  {
+    "id": "sokolniki-mitkovo-d3",
+    "district": "район Сокольники",
+    "scope": "area",
+    "kind": "transport",
+    "sourceType": "local_publication",
+    "sourceTitle": "Московский транспорт — станция Митьково и проход к улице Шумкина",
+    "sourceDate": "2024-08-15",
+    "dateKind": "publication",
+    "sourceUrl": "https://transport.mos.ru/mostrans/all_news/121018",
+    "demo": false,
+    "text": "Городской вокзал Митьково относится к МЦД-3. От вокзала сделали пешеходный проход к улице Шумкина.",
+    "location": {
+      "lat": 55.7855556,
+      "lon": 37.6716667,
+      "radiusMeters": 1250
+    },
+    "locationSourceUrl": "https://ru.wikipedia.org/wiki/Митьково_(платформа)"
+  },
+  {
+    "id": "sokolniki-linden-walk",
+    "district": "район Сокольники",
+    "scope": "area",
+    "kind": "park",
+    "sourceType": "local_publication",
+    "sourceTitle": "Сайт Мэра Москвы — благоустройство у метро «Сокольники»",
+    "sourceDate": "2026-11-15",
+    "dateKind": "checked",
+    "sourceUrl": "https://www.sobyanin.ru/districts/sokolniki",
+    "demo": false,
+    "text": "У станции БКЛ «Сокольники» расширили тротуары. В сторону парка устроили липовую аллею, добавили скамейки и освещение.",
+    "location": {
+      "lat": 55.7903384,
+      "lon": 37.6790624,
+      "radiusMeters": 850
+    },
+    "locationSourceUrl": "https://www.openstreetmap.org/relation/14966577"
+  },
+  {
+    "id": "sokolniki-park-ice-renewal",
+    "district": "район Сокольники",
+    "scope": "area",
+    "kind": "park",
+    "sourceType": "local_publication",
+    "sourceTitle": "Сайт Мэра Москвы — обновление катка «Лёд» в Сокольниках",
+    "sourceDate": "2026-01-26",
+    "dateKind": "publication",
+    "sourceUrl": "https://www.sobyanin.ru/gde-iskat-zimnie-razvlecheniya-v-moskve",
+    "demo": false,
+    "text": "К январю 2026 года в парке «Сокольники» обновили каток «Лёд» площадью более пяти тысяч квадратных метров.",
+    "location": {
+      "lat": 55.797517,
+      "lon": 37.675069,
+      "radiusMeters": 1000
+    },
+    "locationSourceUrl": "https://katki-moskvy.ru/"
+  },
+  {
+    "id": "sokolniki-park-lilac-garden",
+    "district": "район Сокольники",
+    "scope": "area",
+    "kind": "park",
+    "sourceType": "local_publication",
+    "sourceTitle": "Московский спорт — прогулочный маршрут в парке «Сокольники»",
+    "sourceDate": "2026-11-15",
+    "dateKind": "checked",
+    "sourceUrl": "https://walking.sport.mos.ru/sokolniki/sokolniki_m2/",
+    "demo": false,
+    "text": "Городской прогулочный маршрут по парку «Сокольники» проходит через Малый розарий, Сиреневый сад и Путяевские пруды.",
+    "location": {
+      "lat": 55.8008671,
+      "lon": 37.6771096,
+      "radiusMeters": 1150
+    },
+    "locationSourceUrl": "https://www.openstreetmap.org/relation/11884936"
+  }
+]

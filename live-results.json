@@ -1,0 +1,52 @@
+{
+  "apt-01": {
+    "status": "ok",
+    "items": [
+      {
+        "summary": "«В проезде Северного сада, дом 12, корпус 2, вечером лифт дважды останавливался и некоторое время не реагировал на кнопку вызова. Мы сообщили об этом диспетчеру. Починили ли лифт после обращения, пока не знаю.»",
+        "scope": "building",
+        "sourceType": "resident_report",
+        "sourceTitle": "Учебное сообщение жильца",
+        "sourceDate": "2026-11-09",
+        "sourceUrl": "/demo-sources/lift.txt",
+        "demo": true
+      }
+    ]
+  },
+  "apt-02": {
+    "status": "ok",
+    "items": [
+      {
+        "summary": "«Проход от аллеи Лесных фонарей к метро временно ограничен из-за дорожных работ. До 20 ноября пешеходов направляют по обходному маршруту. Срок может измениться.»",
+        "scope": "area",
+        "sourceType": "local_publication",
+        "sourceTitle": "Учебное сообщение о дорожных работах",
+        "sourceDate": "2026-11-12",
+        "sourceUrl": "/demo-sources/metro.txt",
+        "demo": true
+      }
+    ]
+  },
+  "apt-03": {
+    "status": "no_data",
+    "items": []
+  },
+  "apt-04": {
+    "status": "ok",
+    "items": [
+      {
+        "summary": "«Вход во двор со стороны аллеи временно закрыли на ремонт. На калитке указано, что пройти во двор можно через арку со стороны сквера. Дату открытия калитки не указали.»",
+        "scope": "building",
+        "sourceType": "resident_report",
+        "sourceTitle": "Учебное сообщение о дворе",
+        "sourceDate": "2026-11-14",
+        "sourceUrl": "/demo-sources/courtyard.txt",
+        "demo": true
+      }
+    ]
+  },
+  "apt-05": {
+    "status": "no_data",
+    "items": []
+  }
+}

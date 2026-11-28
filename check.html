@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Проверка анализа · Район</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font: 16px/1.5 Inter, system-ui, sans-serif;
+      background: #f5f6f2;
+      color: #18231e;
+    }
+    body { margin: 0; }
+    main {
+      max-width: 38rem;
+      margin: clamp(1rem, 8vw, 5rem) auto;
+      padding: clamp(1rem, 5vw, 2.5rem);
+      background: #fff;
+      border: 1px solid #d8ddd7;
+      border-radius: 1rem;
+    }
+    h1 { margin: 0 0 1.5rem; font-size: clamp(1.5rem, 5vw, 2rem); }
+    label { display: block; font-weight: 600; margin-bottom: .4rem; }
+    select, button {
+      max-width: 100%;
+      font: inherit;
+      padding: .6rem .9rem;
+      border: 1px solid #84948b;
+      border-radius: .5rem;
+    }
+    select { background: #fff; color: inherit; }
+    button { background: #174537; color: #fff; cursor: pointer; margin: .5rem 0; }
+    button:disabled { opacity: .65; cursor: wait; }
+    article { border-top: 1px solid #d8ddd7; padding-top: .75rem; margin-top: 1rem; }
+    .meta { color: #44594e; font-size: .9rem; }
+    a { color: #174537; }
+    @media (max-width: 44rem) { main { margin-inline: 1rem; } }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Проверка анализа Район</h1>
+    <p><a href="{{SITE_BASE}}/districts">Поиск по реальному адресу в десяти районах</a></p>
+    <form id="analysis-form">
+      <label for="listing">Объявление</label>
+      <select id="listing">
+        <option value="apt-01">apt-01 · Лифт</option>
+        <option value="apt-02">apt-02 · Обход к метро</option>
+        <option value="apt-03">apt-03 · Соседний корпус</option>
+        <option value="apt-04" selected>apt-04 · Вход во двор</option>
+        <option value="apt-05">apt-05 · Без материалов</option>
+      </select>
+      <button type="submit">Запустить анализ</button>
+    </form>
+    <p id="status" role="status"></p>
+    <div id="results"></div>
+  </main>
+  <script>
+    const form = document.querySelector('#analysis-form')
+    const listing = document.querySelector('#listing')
+    const button = form.querySelector('button')
+    const status = document.querySelector('#status')
+    const results = document.querySelector('#results')
+
+    form.addEventListener('submit', async (event) => {
+      event.preventDefault()
+      button.disabled = true
+      status.textContent = 'Модель анализирует текст…'
+      results.replaceChildren()
+
+      try {
+        const response = await fetch('{{SITE_BASE}}/api/analysis', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ listingId: listing.value }),
+        })
+        if (!response.ok) {
+          status.textContent = `Ошибка HTTP ${response.status}. Запустите анализ ещё раз.`
+          return
+        }
+
+        const result = await response.json()
+        if (result.status === 'no_data') {
+          status.textContent = 'По этому адресу пока мало сведений.'
+          return
+        }
+        for (const item of result.items) {
+          const article = document.createElement('article')
+          const meta = document.createElement('div')
+          const type = item.sourceType === 'resident_report' ? 'Сообщение жильца' : 'Локальная публикация'
+          meta.className = 'meta'
+          meta.textContent = [type, item.sourceDate, item.demo && 'Демонстрационный источник'].filter(Boolean).join(' · ')
+          const summary = document.createElement('p')
+          summary.textContent = item.summary
+          const link = document.createElement('a')
+          link.href = item.sourceUrl.startsWith('/') ? '{{SITE_BASE}}' + item.sourceUrl : item.sourceUrl
+          link.textContent = item.sourceTitle
+          article.append(meta, summary, link)
+          results.append(article)
+        }
+        status.textContent = 'Анализ готов.'
+      } catch {
+        status.textContent = 'Не удалось связаться с сервисом. Запустите анализ ещё раз.'
+      } finally {
+        button.disabled = false
+      }
+    })
+  </script>
+</body>
+</html>

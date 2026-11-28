@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Район</title>
+  <link rel="stylesheet" href="{{SITE_BASE}}/assets/mash-rayon/analysis-card.css">
+  <style>
+    :root { color-scheme: light; }
+    body {
+      margin: 0;
+      background: #f7f7f2;
+      color: #192720;
+      font: 16px/1.5 Inter, system-ui, sans-serif;
+    }
+    .topbar { border-bottom: 1px solid #dfe3da; background: #fff; }
+    .topbar > div, main {
+      max-width: 68rem;
+      margin-inline: auto;
+      padding-inline: clamp(1rem, 5vw, 3rem);
+    }
+    .topbar > div {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: .6rem 1rem;
+      padding-block: .9rem;
+    }
+    .brand { font-weight: 850; letter-spacing: -.055em; white-space: nowrap; }
+    .brand span { padding: .2rem .35rem; margin-right: .2rem; background: #eaf480; }
+    .topbar a { color: #174537; text-underline-offset: .18em; font-size: .9rem; font-weight: 600; }
+    .property {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: end;
+      justify-content: space-between;
+      gap: 1rem 2rem;
+      margin-block: clamp(1rem, 3vw, 2rem);
+      padding: clamp(1.125rem, 4vw, 2rem);
+      border-radius: .85rem;
+      color: #fff;
+      background: #173328;
+    }
+    h1 {
+      max-width: 21ch;
+      margin: .25rem 0 0;
+      font-size: clamp(1.55rem, 4vw, 2.9rem);
+      line-height: 1.09;
+      letter-spacing: -.035em;
+      overflow-wrap: anywhere;
+      text-wrap: balance;
+    }
+    .district { margin: 0; color: #e1efad; font-size: .9rem; }
+    .switcher { min-width: 0; width: min(100%, 18rem); max-width: 100%; }
+    label { display: block; margin-bottom: .35rem; font-size: .875rem; font-weight: 650; }
+    select {
+      box-sizing: border-box;
+      width: 100%;
+      padding: .55rem .65rem;
+      border: 1px solid #a4b2a2;
+      border-radius: .45rem;
+      background: #fff;
+      color: #192720;
+      font: inherit;
+    }
+    select:focus-visible { outline: 2px solid #eaf480; outline-offset: .2rem; }
+    #listing-analysis { padding-bottom: clamp(1.5rem, 5vw, 3rem); }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <span class="brand">Район</span>
+      <a href="{{SITE_BASE}}/districts">Найти другой дом</a>
+    </div>
+  </header>
+  <main>
+    <div class="property">
+      <div>
+        <p class="district" id="listing-district">Сокольники · Москва</p>
+        <h1 id="listing-heading">Матросская Тишина, 19, корп. 2</h1>
+      </div>
+      <div class="switcher">
+        <label for="listing-address">Сменить адрес</label>
+        <select id="listing-address">
+          <option data-district="Сокольники">Матросская Тишина, 19, корп. 2</option>
+          <option data-district="Сокольники">Сокольническая площадь, 9</option>
+          <option data-district="Басманный район">Старая Басманная улица, 25, стр. 5</option>
+          <option data-district="Басманный район">Колпачный переулок, 6, стр. 4</option>
+          <option data-district="Лефортово">Боровая улица, 10, корп. 2</option>
+          <option data-district="Таганский район">Большая Андроньевская улица, 20</option>
+          <option data-district="Мещанский район">Трифоновская улица, 55</option>
+          <option data-district="Басманный район">Гороховский переулок, 21</option>
+          <option data-district="Лефортово">Красноказарменная улица, 12, корп. 1</option>
+        </select>
+      </div>
+    </div>
+    <div id="listing-analysis"></div>
+  </main>
+  <script type="module">
+    import { mountAnalysisCard } from '{{SITE_BASE}}/assets/mash-rayon/analysis-card.js'
+
+    const siteBase = '{{SITE_BASE}}'
+    const address = document.querySelector('#listing-address')
+    const heading = document.querySelector('#listing-heading')
+    const district = document.querySelector('#listing-district')
+    const root = document.querySelector('#listing-analysis')
+    const requested = new URLSearchParams(location.search).get('address')?.trim()
+    if (requested && requested.length <= 200) {
+      if (![...address.options].some(option => option.value === requested)) {
+        address.add(new Option(requested, requested))
+      }
+      address.value = requested
+    }
+    function showListing() {
+      heading.textContent = address.value
+      const districtName = address.selectedOptions[0].dataset.district
+      district.textContent = districtName ? districtName + ' · Москва' : 'Москва'
+      document.title = address.value + ' · Район'
+      mountAnalysisCard(root, { address: address.value, apiBase: siteBase })
+    }
+    address.addEventListener('change', () => {
+      const selected = new URL(location.href)
+      selected.searchParams.set('address', address.value)
+      history.replaceState(null, '', selected)
+      showListing()
+    })
+    showListing()
+  </script>
+</body>
+</html>

@@ -1,0 +1,242 @@
+[
+  {
+    "id": "basmanny-municipal-ward",
+    "scope": "area",
+    "kind": "district",
+    "sourceType": "local_publication",
+    "sourceTitle": "Муниципальный округ Басманный — территория и границы",
+    "sourceDate": "2026-11-15",
+    "dateKind": "checked",
+    "sourceUrl": "https://basmanvmo.ru/municipalnyy-okrug",
+    "demo": false,
+    "text": "Басманный район находится в северо-восточной части Центрального административного округа Москвы. Через район протекает Яуза."
+  },
+  {
+    "id": "basmanny-yard-renewals-2026",
+    "scope": "area",
+    "kind": "district_works",
+    "sourceType": "local_publication",
+    "sourceTitle": "Московский паркинг — итоги благоустройства дворов ЦАО",
+    "sourceDate": "2026-10-22",
+    "dateKind": "publication",
+    "sourceUrl": "https://parking.mos.ru/news/6885/",
+    "demo": false,
+    "text": "В 2026 году Басманный район вошёл в число районов ЦАО с наибольшим числом дворов, обновлённых на деньги от платных парковок. Всего в ЦАО по этой программе обновили 48 придомовых территорий."
+  },
+  {
+    "id": "basmanny-sad-baumana",
+    "scope": "area",
+    "kind": "park",
+    "sourceType": "local_publication",
+    "sourceTitle": "Сад имени Баумана — адрес и режим работы",
+    "sourceDate": "2026-11-15",
+    "dateKind": "checked",
+    "sourceUrl": "https://sadbaumana.ru/contacts",
+    "demo": false,
+    "text": "Сад имени Баумана находится на Старой Басманной улице, дом 15А, строение 4. На сайте сада указан режим с 06:00 до 24:00.",
+    "location": {
+      "lat": 55.7676448,
+      "lon": 37.6594063,
+      "radiusMeters": 1050
+    },
+    "locationSourceUrl": "https://www.openstreetmap.org/relation/2377386"
+  },
+  {
+    "id": "basmanny-nemetskiy-rynok",
+    "scope": "area",
+    "kind": "park",
+    "sourceType": "local_publication",
+    "sourceTitle": "МОСГАЗ — благоустройство сквера «Немецкий рынок»",
+    "sourceDate": "2026-09-08",
+    "dateKind": "publication",
+    "sourceUrl": "https://www.mos-gaz.ru/press-service/news-moscow/2026/09/08/10140",
+    "demo": false,
+    "text": "В 2026 году обновили сквер «Немецкий рынок» рядом с домами 7 и 7А на Ладожской улице. В сквере оборудовали детскую площадку, уличные тренажёры и отдельную площадку для выгула собак.",
+    "location": {
+      "lat": 55.7716592,
+      "lon": 37.6830085,
+      "radiusMeters": 850
+    },
+    "locationSourceUrl": "https://www.openstreetmap.org/way/448816800"
+  },
+  {
+    "id": "basmanny-milyutinskiy-sad",
+    "scope": "area",
+    "kind": "park",
+    "sourceType": "local_publication",
+    "sourceTitle": "Сайт Мэра Москвы — итоги благоустройства в ЦАО",
+    "sourceDate": "2026-11-05",
+    "dateKind": "publication",
+    "sourceUrl": "https://www.sobyanin.ru/itogi-blagoustroistva-2026-tsentralnyi-okrug",
+    "demo": false,
+    "text": "В 2025 году в Басманном районе привели в порядок Милютинский сад на Покровском бульваре.",
+    "location": {
+      "lat": 55.7561111,
+      "lon": 37.6466667,
+      "radiusMeters": 850
+    },
+    "locationSourceUrl": "https://ru.wikipedia.org/wiki/Милютинский_сад"
+  },
+  {
+    "id": "basmanny-gorka",
+    "scope": "area",
+    "kind": "park",
+    "sourceType": "local_publication",
+    "sourceTitle": "Сайт Мэра Москвы — благоустройство Басманного района",
+    "sourceDate": "2026-11-15",
+    "dateKind": "checked",
+    "sourceUrl": "https://www.sobyanin.ru/districts/basmanny",
+    "demo": false,
+    "text": "В Большом Спасоглинищевском переулке открыт парк «Горка». В профиле района также отмечена реставрация детского городка «Сказки Пушкина».",
+    "location": {
+      "lat": 55.7559368,
+      "lon": 37.6360371,
+      "radiusMeters": 850
+    },
+    "locationSourceUrl": "https://www.openstreetmap.org/relation/7458555"
+  },
+  {
+    "id": "basmanny-lefortovskiy-park",
+    "scope": "area",
+    "kind": "park",
+    "sourceType": "local_publication",
+    "sourceTitle": "Сад имени Баумана — режим работы Лефортовского парка",
+    "sourceDate": "2026-11-15",
+    "dateKind": "checked",
+    "sourceUrl": "https://sadbaumana.ru/contacts",
+    "demo": false,
+    "text": "На другом берегу Яузы, в соседнем Лефортове, расположен Лефортовский парк. Администрация парка указывает режим с 05:00 до 24:00.",
+    "location": {
+      "lat": 55.7651816,
+      "lon": 37.6899722,
+      "radiusMeters": 900
+    },
+    "locationSourceUrl": "https://www.openstreetmap.org/relation/3944428"
+  },
+  {
+    "id": "basmanny-metro-baumanskaya",
+    "scope": "area",
+    "kind": "transport",
+    "sourceType": "local_publication",
+    "sourceTitle": "Сайт Мэра Москвы — метро «Бауманская»",
+    "sourceDate": "2026-11-15",
+    "dateKind": "checked",
+    "sourceUrl": "https://www.sobyanin.ru/districts/basmanny",
+    "demo": false,
+    "text": "В районе находится станция метро «Бауманская» Арбатско-Покровской линии. В ходе реконструкции 2015 года на станции заменили эскалаторы и обновили инженерное оборудование.",
+    "location": {
+      "lat": 55.7730392,
+      "lon": 37.6805494,
+      "radiusMeters": 1200
+    },
+    "locationSourceUrl": "https://www.openstreetmap.org/node/242546356"
+  },
+  {
+    "id": "basmanny-metro-electrozavodskaya",
+    "scope": "area",
+    "kind": "transport",
+    "sourceType": "local_publication",
+    "sourceTitle": "Московский метрополитен — пересадка на «Электрозаводской»",
+    "sourceDate": "2025-07-28",
+    "dateKind": "publication",
+    "sourceUrl": "https://mosmetro.ru/news/details/7487",
+    "demo": false,
+    "text": "В 2025 году на «Электрозаводской» открыли подземный переход между станциями Большой кольцевой и Арбатско-Покровской линий метро.",
+    "location": {
+      "lat": 55.7802845,
+      "lon": 37.7029935,
+      "radiusMeters": 1200
+    },
+    "locationSourceUrl": "https://www.openstreetmap.org/node/8268702705"
+  },
+  {
+    "id": "basmanny-yauza-footbridge",
+    "scope": "area",
+    "kind": "transport",
+    "sourceType": "local_publication",
+    "sourceTitle": "Сайт Мэра Москвы — пешеходный мост у «Электрозаводской»",
+    "sourceDate": "2026-11-15",
+    "dateKind": "checked",
+    "sourceUrl": "https://www.sobyanin.ru/districts/basmanny",
+    "demo": false,
+    "text": "В составе пересадочного узла «Электрозаводская» построили пешеходный мост через Яузу. Он соединяет Рубцовскую и Семёновскую набережные.",
+    "location": {
+      "lat": 55.7802845,
+      "lon": 37.7029935,
+      "radiusMeters": 1150
+    },
+    "locationSourceUrl": "https://www.openstreetmap.org/node/8268702705"
+  },
+  {
+    "id": "basmanny-metro-krasnye-vorota",
+    "scope": "area",
+    "kind": "transport",
+    "sourceType": "local_publication",
+    "sourceTitle": "Московский метрополитен — справочник станции «Красные Ворота»",
+    "sourceDate": "2026-11-15",
+    "dateKind": "checked",
+    "sourceUrl": "https://www.mosmetro.ru/passengers/information/stations/13",
+    "demo": false,
+    "text": "Станция метро «Красные Ворота» находится на Сокольнической линии. Выход № 2 ведёт к Новой Басманной и Каланчёвской улицам.",
+    "location": {
+      "lat": 55.7690244,
+      "lon": 37.6489874,
+      "radiusMeters": 1100
+    },
+    "locationSourceUrl": "https://www.openstreetmap.org/node/6938823554"
+  },
+  {
+    "id": "basmanny-metro-chistye-prudy",
+    "scope": "area",
+    "kind": "transport",
+    "sourceType": "local_publication",
+    "sourceTitle": "Московский метрополитен — справочник станции «Чистые пруды»",
+    "sourceDate": "2026-11-15",
+    "dateKind": "checked",
+    "sourceUrl": "https://mosmetro.ru/passengers/information/stations/14",
+    "demo": false,
+    "text": "На станции «Чистые пруды» Сокольнической линии есть пересадки на «Тургеневскую» и «Сретенский бульвар». Выход № 1 ведёт к Чистопрудному бульвару.",
+    "location": {
+      "lat": 55.7658711,
+      "lon": 37.639028,
+      "radiusMeters": 1250
+    },
+    "locationSourceUrl": "https://www.openstreetmap.org/node/267335317"
+  },
+  {
+    "id": "basmanny-kurskaya-hub",
+    "scope": "area",
+    "kind": "transport",
+    "sourceType": "local_publication",
+    "sourceTitle": "Комплексное развитие территорий Москвы — транспорт у Верхней Сыромятнической",
+    "sourceDate": "2026-03-06",
+    "dateKind": "publication",
+    "sourceUrl": "https://krt.mos.ru/news/v-basmannom-rayone-blagodarya-proektu-krt-poyavitsya-obshchestvenno-delovoe-prostranstvo/",
+    "demo": false,
+    "text": "Пересадочный узел у Курского вокзала включает станции метро «Курская» и «Чкаловская», а также станцию Курская диаметров МЦД-2 и МЦД-4.",
+    "location": {
+      "lat": 55.7571978,
+      "lon": 37.6593319,
+      "radiusMeters": 1250
+    },
+    "locationSourceUrl": "https://www.openstreetmap.org/node/1123660474"
+  },
+  {
+    "id": "basmanny-upper-syromyatnicheskaya-krt",
+    "scope": "area",
+    "kind": "planning",
+    "sourceType": "local_publication",
+    "sourceTitle": "Комплексное развитие территорий Москвы — проект на Верхней Сыромятнической",
+    "sourceDate": "2026-03-06",
+    "dateKind": "publication",
+    "sourceUrl": "https://krt.mos.ru/news/v-basmannom-rayone-blagodarya-proektu-krt-poyavitsya-obshchestvenno-delovoe-prostranstvo/",
+    "demo": false,
+    "text": "В марте 2026 года город сообщил о публикации проекта комплексного развития двух участков на Верхней Сыромятнической улице, владение 7. В опубликованном проекте предусмотрено общественно-деловое пространство.",
+    "location": {
+      "lat": 55.7548538,
+      "lon": 37.6618553,
+      "radiusMeters": 700
+    },
+    "locationSourceUrl": "https://www.openstreetmap.org/way/110601285"
+  }
+]

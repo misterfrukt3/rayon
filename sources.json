@@ -1,0 +1,101 @@
+[
+  {
+    "id": "lift",
+    "candidateListingIds": ["apt-01", "apt-03"],
+    "address": "Москва, проезд Северного сада, 12, корп. 2",
+    "scope": "building",
+    "sourceType": "resident_report",
+    "sourceTitle": "Учебное сообщение жильца",
+    "sourceDate": "2026-11-09",
+    "sourceUrl": "/demo-sources/lift.txt",
+    "demo": true
+  },
+  {
+    "id": "metro",
+    "candidateListingIds": ["apt-02"],
+    "address": "Москва, аллея Лесных фонарей, проход к метро",
+    "scope": "area",
+    "sourceType": "local_publication",
+    "sourceTitle": "Учебное сообщение о дорожных работах",
+    "sourceDate": "2026-11-12",
+    "sourceUrl": "/demo-sources/metro.txt",
+    "demo": true
+  },
+  {
+    "id": "courtyard",
+    "candidateListingIds": ["apt-04"],
+    "address": "Москва, аллея Лесных фонарей, 17",
+    "scope": "building",
+    "sourceType": "resident_report",
+    "sourceTitle": "Учебное сообщение о дворе",
+    "sourceDate": "2026-11-14",
+    "sourceUrl": "/demo-sources/courtyard.txt",
+    "demo": true
+  },
+  {
+    "id": "water",
+    "candidateListingIds": ["apt-23"],
+    "address": "Москва, проезд Латунных ключей, 6",
+    "scope": "building",
+    "sourceType": "resident_report",
+    "sourceTitle": "Учебное сообщение о горячей воде",
+    "sourceDate": "2026-11-15",
+    "sourceUrl": "/demo-sources/water.txt",
+    "demo": true
+  },
+  {
+    "id": "evening-noise",
+    "candidateListingIds": ["apt-26"],
+    "address": "Москва, аллея Керамических мастерских, 3",
+    "scope": "building",
+    "sourceType": "resident_report",
+    "sourceTitle": "Учебное сообщение о шуме во дворе",
+    "sourceDate": "2026-11-15",
+    "sourceUrl": "/demo-sources/evening-noise.txt",
+    "demo": true
+  },
+  {
+    "id": "intercom",
+    "candidateListingIds": ["apt-30"],
+    "address": "Москва, улица Цветных занавесок, 14",
+    "scope": "building",
+    "sourceType": "resident_report",
+    "sourceTitle": "Учебное сообщение о домофоне",
+    "sourceDate": "2026-11-15",
+    "sourceUrl": "/demo-sources/intercom.txt",
+    "demo": true
+  },
+  {
+    "id": "courtyard-light",
+    "candidateListingIds": ["apt-33"],
+    "address": "Москва, переулок Стеклянных вывесок, 8",
+    "scope": "building",
+    "sourceType": "local_publication",
+    "sourceTitle": "Учебная публикация об освещении",
+    "sourceDate": "2026-11-15",
+    "sourceUrl": "/demo-sources/courtyard-light.txt",
+    "demo": true
+  },
+  {
+    "id": "sidewalk",
+    "candidateListingIds": ["apt-37"],
+    "address": "Москва, улица Синих веранд, 9",
+    "scope": "building",
+    "sourceType": "local_publication",
+    "sourceTitle": "Учебная публикация о тротуаре",
+    "sourceDate": "2026-11-15",
+    "sourceUrl": "/demo-sources/sidewalk.txt",
+    "demo": true
+  },
+  {
+    "id": "benches",
+    "candidateListingIds": ["apt-40"],
+    "address": "Москва, проезд Каштановых свистков, 7",
+    "scope": "building",
+    "sourceType": "resident_report",
+    "sourceTitle": "Учебное сообщение о дворе",
+    "sourceDate": "2026-11-15",
+    "sourceUrl": "/demo-sources/benches.txt",
+    "demo": true
+  }
+]

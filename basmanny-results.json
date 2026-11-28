@@ -1,0 +1,1503 @@
+{
+  "coverage": {
+    "indexedAddresses": 3834,
+    "garAddresses": 3306,
+    "buildingFacts": 807,
+    "buildingCondition": 699,
+    "yardFacts": 703,
+    "yardCondition": 16,
+    "areaFacts": 3834,
+    "allScopes": 648,
+    "unmatchedYardAddresses": [
+      "Москва, Бауманская улица, вл. 40/1",
+      "Москва, Бауманская улица, д. 43, стр. 5",
+      "Москва, Большая Почтовая улица, д. 18-20, корп. 16",
+      "Москва, Гороховский переулок, д. 12",
+      "Москва, Доброслободская улица, д. 16, стр. 1",
+      "Москва, Старая Басманная улица, д. 6"
+    ],
+    "conflictingRegistryLinks": 4
+  },
+  "requests": {
+    "browser_default": {
+      "query": "Гороховский переулок, 21",
+      "httpStatus": 200,
+      "response": {
+        "status": "ok",
+        "modelStatus": "ok",
+        "address": "Москва, Гороховский пер., д. 21",
+        "addressId": "gar-73085178",
+        "district": "Басманный район",
+        "addressSource": {
+          "title": "ФНС России · Государственный адресный реестр",
+          "url": "https://www.nalog.gov.ru/opendata/7707329152-fias/",
+          "date": "2026-11-13",
+          "dateKind": "snapshot"
+        },
+        "coverage": {
+          "building": {
+            "status": "ok",
+            "count": 6,
+            "conditionStatus": "documented"
+          },
+          "yard": {
+            "status": "ok",
+            "count": 4,
+            "conditionStatus": "documented"
+          },
+          "area": {
+            "status": "ok",
+            "count": 9
+          }
+        },
+        "items": [
+          {
+            "scope": "building",
+            "sourceType": "public_record",
+            "sourceTitle": "ГИС ЖКХ — реестр объектов жилищного фонда",
+            "sourceDate": "2026-11-14",
+            "sourceUrl": "https://dom.gosuslugi.ru/#!/house-view?guid=61543c83-9951-4d40-99cc-dffb5fb3a987&typeCode=1",
+            "demo": false,
+            "kind": "condition",
+            "summary": "В карточке ГИС ЖКХ указан статус дома «Исправный».",
+            "highlight": true,
+            "dateKind": "updated"
+          },
+          {
+            "scope": "building",
+            "sourceType": "public_record",
+            "sourceTitle": "ГИС ЖКХ — реестр объектов жилищного фонда",
+            "sourceDate": "2026-11-14",
+            "sourceUrl": "https://dom.gosuslugi.ru/#!/house-view?guid=61543c83-9951-4d40-99cc-dffb5fb3a987&typeCode=1",
+            "demo": false,
+            "kind": "profile",
+            "summary": "В карточке ГИС ЖКХ указан 1981 год постройки.",
+            "highlight": false,
+            "dateKind": "updated"
+          },
+          {
+            "scope": "building",
+            "sourceType": "public_record",
+            "sourceTitle": "ППК ФРТ — многоквартирные дома в программе капремонта (КР 1.1)",
+            "sourceDate": "2026-11-01",
+            "sourceUrl": "https://xn--80adsazqn.xn--p1aee.xn--p1ai/opendata/export/184",
+            "demo": false,
+            "kind": "profile",
+            "summary": "Год ввода дома в эксплуатацию по выгрузке ФРТ — 1981. Этажность (максимум) — 16. Общая площадь здания — 5333 м².",
+            "highlight": false,
+            "dateKind": "snapshot"
+          },
+          {
+            "scope": "building",
+            "sourceType": "public_record",
+            "sourceTitle": "ППК ФРТ — многоквартирные дома в программе капремонта (КР 1.1)",
+            "sourceDate": "2026-11-01",
+            "sourceUrl": "https://xn--80adsazqn.xn--p1aee.xn--p1ai/opendata/export/184",
+            "demo": false,
+            "kind": "repair_program",
+            "summary": "Дата включения дома в региональную программу капремонта — 29.12.2014.",
+            "highlight": false,
+            "dateKind": "snapshot"
+          },
+          {
+            "scope": "building",
+            "sourceType": "public_record",
+            "sourceTitle": "ППК ФРТ — конструктивные элементы и инженерные системы (КР 1.2)",
+            "sourceDate": "2026-11-01",
+            "sourceUrl": "https://xn--80adsazqn.xn--p1aee.xn--p1ai/opendata/export/269",
+            "demo": false,
+            "kind": "facilities",
+            "summary": "Лифты без указанной в реестре даты вывода из эксплуатации (грузовой лифт — 1; пассажирский лифт — 1). Тип кровли — плоская, из рулонных материалов.",
+            "highlight": false,
+            "dateKind": "snapshot"
+          },
+          {
+            "scope": "building",
+            "sourceType": "public_record",
+            "sourceTitle": "ППК ФРТ — работы по капитальному ремонту (КР 1.3)",
+            "sourceDate": "2026-11-01",
+            "sourceUrl": "https://xn--80adsazqn.xn--p1aee.xn--p1ai/opendata/export/354",
+            "demo": false,
+            "kind": "repair_plan",
+            "summary": "В программе указан 2026 год (ремонт крыши; ремонт фасада). Для этих работ в выгрузке нет даты завершения.",
+            "highlight": false,
+            "dateKind": "snapshot"
+          },
+          {
+            "scope": "yard",
+            "sourceType": "local_publication",
+            "sourceTitle": "Басманное самоуправление — наблюдения при обходе",
+            "sourceDate": "2026-08-16",
+            "sourceUrl": "https://t.me/basmannoesamoupravlenie/11816",
+            "demo": false,
+            "kind": "condition",
+            "summary": "На обходе 12 августа 2026 года «Басманное самоуправление» отметило чистые тротуары и подстриженные изгороди. Участники сообщили о замечаниях к состоянию контейнерных баков, а жители попросили обновить песок на детской площадке.",
+            "highlight": true,
+            "status": "observed"
+          },
+          {
+            "scope": "yard",
+            "sourceType": "local_publication",
+            "sourceTitle": "Решение Совета депутатов Басманного № 12/2",
+            "sourceDate": "2026-10-27",
+            "sourceUrl": "https://www.amom-mmv.ru/assets/files/resolutions/%D0%A6%D0%90%D0%9E/%D0%91%D0%B0%D1%81%D0%BC%D0%B0%D0%BD%D0%BD%D1%8B%D0%B9/%D0%BC%D1%83%D0%BD%D0%B8%D1%86%D0%B8%D0%BF%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9-%D0%BE%D0%BA%D1%80%D1%83%D0%B3-%D0%B1%D0%B0%D1%81%D0%BC%D0%B0%D0%BD%D0%BD%D1%8B%D0%B9-%D1%80%D0%B5%D1%88%D0%B5%D0%BD%D0%B8%D0%B5-%D1%81%D0%BE%D0%B2%D0%B5%D1%82%D0%B0-%D0%B4%D0%B5%D0%BF%D1%83%D1%82%D0%B0%D1%82%D0%BE%D0%B2-%D0%BE%D1%82-27.10.2026-%E2%84%96-12-2.pdf#page=4",
+            "demo": false,
+            "kind": "works",
+            "summary": "В утверждённом перечне на 2026 год для двора указан выборочный поддерживающий ремонт.",
+            "highlight": false,
+            "status": "planned"
+          },
+          {
+            "scope": "yard",
+            "sourceType": "local_publication",
+            "sourceTitle": "Отчёт ГБУ «Жилищник Басманного района» за 2024 год",
+            "sourceDate": "2025-02-11",
+            "sourceUrl": "https://basmanvmo.ru/users/media/document/%D0%9E%D1%82%D1%87%D0%B5%D1%82%20%D0%B4%D0%B8%D1%80%D0%B5%D0%BA%D1%82%D0%BE%D1%80%D0%B0%20%D0%93%D0%91%D0%A3%20%D0%96%D0%B8%D0%BB%D0%B8%D1%89%D0%BD%D0%B8%D0%BA%20%D0%BE%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B5%20%D0%B2%202024%20%D0%B3%D0%BE%D0%B4%D1%83.pdf#page=7",
+            "demo": false,
+            "kind": "works",
+            "summary": "По годовому отчёту «Жилищника Басманного района», работы по благоустройству этой дворовой территории провели в 2024 году.",
+            "highlight": false,
+            "status": "completed"
+          },
+          {
+            "scope": "yard",
+            "sourceType": "local_publication",
+            "sourceTitle": "Департамент природопользования Москвы — архивный реестр объектов, 2022",
+            "sourceDate": null,
+            "sourceUrl": "https://www.mos.ru/upload/content/files/Prilojenie1pochva2022%2805-09-227_21%29.pdf#page=175",
+            "demo": false,
+            "kind": "passport",
+            "summary": "В редакции городского реестра за 2022 год для территории по этому адресу указан паспорт благоустройства № 163716. Ответственным в тот период указан ГБУ «Жилищник Басманного района».",
+            "highlight": false,
+            "status": "listed"
+          },
+          {
+            "scope": "area",
+            "sourceType": "map",
+            "sourceTitle": "© Участники OpenStreetMap",
+            "sourceDate": "2026-11-15",
+            "sourceUrl": "https://www.openstreetmap.org/way/178154881",
+            "demo": false,
+            "kind": "playground",
+            "summary": "На карте отмечен объект «Детская площадка». Расстояние по прямой — около 25 м.",
+            "highlight": true,
+            "dateKind": "snapshot",
+            "distanceMeters": 25
+          },
+          {
+            "scope": "area",
+            "sourceType": "official_document",
+            "sourceTitle": "Департамент здравоохранения Москвы — реестр зон обслуживания, файл за март 2026 года",
+            "sourceDate": "2026-03-17",
+            "sourceUrl": "https://www.mos.ru/upload/documents/files/4577/2Prilojenie_1_k_prikazy_303_17_03_26.pdf#page=76",
+            "demo": false,
+            "kind": "service",
+            "summary": "Файл реестра зон обслуживания за март 2026 года указывает для этого адреса поликлиники для взрослых — ГБУЗ ГП № 46 филиал № 1 ДЗМ, для детей — ГБУЗ ДГП № 104 филиал № 1 ДЗМ.",
+            "highlight": false,
+            "dateKind": "snapshot"
+          },
+          {
+            "scope": "area",
+            "sourceType": "local_publication",
+            "sourceTitle": "Сад имени Баумана — адрес и режим работы",
+            "sourceDate": "2026-11-15",
+            "sourceUrl": "https://sadbaumana.ru/contacts",
+            "demo": false,
+            "kind": "park",
+            "summary": "Сад имени Баумана находится на Старой Басманной улице, дом 15А, строение 4. На сайте сада указан режим с 06:00 до 24:00.",
+            "highlight": false,
+            "dateKind": "checked",
+            "distanceMeters": 561
+          },
+          {
+            "scope": "area",
+            "sourceType": "local_publication",
+            "sourceTitle": "Сайт Мэра Москвы — метро «Бауманская»",
+            "sourceDate": "2026-11-15",
+            "sourceUrl": "https://www.sobyanin.ru/districts/basmanny",
+            "demo": false,
+            "kind": "transport",
+            "summary": "В районе находится станция метро «Бауманская» Арбатско-Покровской линии. В ходе реконструкции 2015 года на станции заменили эскалаторы и обновили инженерное оборудование.",
+            "highlight": false,
+            "dateKind": "checked",
+            "distanceMeters": 1089
+          },
+          {
+            "scope": "area",
+            "sourceType": "local_publication",
+            "sourceTitle": "Комплексное развитие территорий Москвы — транспорт у Верхней Сыромятнической",
+            "sourceDate": "2026-03-06",
+            "sourceUrl": "https://krt.mos.ru/news/v-basmannom-rayone-blagodarya-proektu-krt-poyavitsya-obshchestvenno-delovoe-prostranstvo/",
+            "demo": false,
+            "kind": "transport",
+            "summary": "Пересадочный узел у Курского вокзала включает станции метро «Курская» и «Чкаловская», а также станцию Курская диаметров МЦД-2 и МЦД-4.",
+            "highlight": false,
+            "dateKind": "publication",
+            "distanceMeters": 1143
+          },
+          {
+            "scope": "area",
+            "sourceType": "local_publication",
+            "sourceTitle": "Муниципальный округ Басманный — территория и границы",
+            "sourceDate": "2026-11-15",
+            "sourceUrl": "https://basmanvmo.ru/municipalnyy-okrug",
+            "demo": false,
+            "kind": "district",
+            "summary": "Басманный район находится в северо-восточной части Центрального административного округа Москвы. Через район протекает Яуза.",
+            "highlight": false,
+            "dateKind": "checked"
+          },
+          {
+            "scope": "area",
+            "sourceType": "local_publication",
+            "sourceTitle": "Московский паркинг — итоги благоустройства дворов ЦАО",
+            "sourceDate": "2026-10-22",
+            "sourceUrl": "https://parking.mos.ru/news/6885/",
+            "demo": false,
+            "kind": "district_works",
+            "summary": "В 2026 году Басманный район вошёл в число районов ЦАО с наибольшим числом дворов, обновлённых на деньги от платных парковок. Всего в ЦАО по этой программе обновили 48 придомовых территорий.",
+            "highlight": false,
+            "dateKind": "publication"
+          },
+          {
+            "scope": "area",
+            "sourceType": "map",
+            "sourceTitle": "© Участники OpenStreetMap",
+            "sourceDate": "2026-11-15",
+            "sourceUrl": "https://www.openstreetmap.org/way/178154848",
+            "demo": false,
+            "kind": "pitch",
+            "summary": "На карте отмечен объект «Спортивная площадка». Расстояние по прямой — около 111 м.",
+            "highlight": false,
+            "dateKind": "snapshot",
+            "distanceMeters": 111
+          },
+          {
+            "scope": "area",
+            "sourceType": "map",
+            "sourceTitle": "© Участники OpenStreetMap",
+            "sourceDate": "2026-11-15",
+            "sourceUrl": "https://www.openstreetmap.org/way/1541099159",
+            "demo": false,
+            "kind": "fitness_station",
+            "summary": "На карте отмечен объект «Уличные тренажёры». Расстояние по прямой — около 165 м.",
+            "highlight": false,
+            "dateKind": "snapshot",
+            "distanceMeters": 165
+          }
+        ]
+      }
+    },
+    "full_profile": {
+      "query": "Бауманская улица 33/2с1",
+      "httpStatus": 200,
+      "response": {
+        "status": "ok",
+        "modelStatus": "ok",
+        "address": "Москва, Бауманская ул., д. 33/2, стр. 1",
+        "addressId": "gar-56218209",
+        "district": "Басманный район",
+        "addressSource": {
+          "title": "ФНС России · Государственный адресный реестр",
+          "url": "https://www.nalog.gov.ru/opendata/7707329152-fias/",
+          "date": "2026-11-13",
+          "dateKind": "snapshot"
+        },
+        "coverage": {
+          "building": {
+            "status": "ok",
+            "count": 5,
+            "conditionStatus": "documented"
+          },
+          "yard": {
+            "status": "ok",
+            "count": 3,
+            "conditionStatus": "no_data"
+          },
+          "area": {
+            "status": "ok",
+            "count": 8
+          }
+        },
+        "items": [
+          {
+            "scope": "building",
+            "sourceType": "public_record",
+            "sourceTitle": "ГИС ЖКХ — реестр объектов жилищного фонда",
+            "sourceDate": "2026-11-14",
+            "sourceUrl": "https://dom.gosuslugi.ru/#!/house-view?guid=fef9331f-8a43-430a-8cbd-c76629b8b6f5&typeCode=1",
+            "demo": false,
+            "kind": "condition",
+            "summary": "В карточке ГИС ЖКХ указан статус дома «Исправный».",
+            "highlight": true,
+            "dateKind": "updated"
+          },
+          {
+            "scope": "building",
+            "sourceType": "public_record",
+            "sourceTitle": "ГИС ЖКХ — реестр объектов жилищного фонда",
+            "sourceDate": "2026-11-14",
+            "sourceUrl": "https://dom.gosuslugi.ru/#!/house-view?guid=fef9331f-8a43-430a-8cbd-c76629b8b6f5&typeCode=1",
+            "demo": false,
+            "kind": "profile",
+            "summary": "В карточке ГИС ЖКХ указан 1917 год постройки.",
+            "highlight": false,
+            "dateKind": "updated"
+          },
+          {
+            "scope": "building",
+            "sourceType": "public_record",
+            "sourceTitle": "ППК ФРТ — многоквартирные дома в программе капремонта (КР 1.1)",
+            "sourceDate": "2026-11-01",
+            "sourceUrl": "https://xn--80adsazqn.xn--p1aee.xn--p1ai/opendata/export/184",
+            "demo": false,
+            "kind": "profile",
+            "summary": "Год ввода дома в эксплуатацию по выгрузке ФРТ — 1917. Этажность (максимум) — 4. Общая площадь здания — 5142 м².",
+            "highlight": false,
+            "dateKind": "snapshot"
+          },
+          {
+            "scope": "building",
+            "sourceType": "public_record",
+            "sourceTitle": "ППК ФРТ — многоквартирные дома в программе капремонта (КР 1.1)",
+            "sourceDate": "2026-11-01",
+            "sourceUrl": "https://xn--80adsazqn.xn--p1aee.xn--p1ai/opendata/export/184",
+            "demo": false,
+            "kind": "repair_program",
+            "summary": "Дата включения дома в региональную программу капремонта — 25.12.2015.",
+            "highlight": false,
+            "dateKind": "snapshot"
+          },
+          {
+            "scope": "building",
+            "sourceType": "public_record",
+            "sourceTitle": "ППК ФРТ — работы по капитальному ремонту (КР 1.3)",
+            "sourceDate": "2026-11-01",
+            "sourceUrl": "https://xn--80adsazqn.xn--p1aee.xn--p1ai/opendata/export/354",
+            "demo": false,
+            "kind": "repair_plan",
+            "summary": "В программе указан 2035 год (ремонт крыши). Для этих работ в выгрузке нет даты завершения.",
+            "highlight": false,
+            "dateKind": "snapshot"
+          },
+          {
+            "scope": "yard",
+            "sourceType": "local_publication",
+            "sourceTitle": "Решение Совета депутатов Басманного № 12/2",
+            "sourceDate": "2026-10-27",
+            "sourceUrl": "https://www.amom-mmv.ru/assets/files/resolutions/%D0%A6%D0%90%D0%9E/%D0%91%D0%B0%D1%81%D0%BC%D0%B0%D0%BD%D0%BD%D1%8B%D0%B9/%D0%BC%D1%83%D0%BD%D0%B8%D1%86%D0%B8%D0%BF%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9-%D0%BE%D0%BA%D1%80%D1%83%D0%B3-%D0%B1%D0%B0%D1%81%D0%BC%D0%B0%D0%BD%D0%BD%D1%8B%D0%B9-%D1%80%D0%B5%D1%88%D0%B5%D0%BD%D0%B8%D0%B5-%D1%81%D0%BE%D0%B2%D0%B5%D1%82%D0%B0-%D0%B4%D0%B5%D0%BF%D1%83%D1%82%D0%B0%D1%82%D0%BE%D0%B2-%D0%BE%D1%82-27.10.2026-%E2%84%96-12-2.pdf#page=3",
+            "demo": false,
+            "kind": "works",
+            "summary": "В утверждённом перечне на 2026 год для двора указан выборочный поддерживающий ремонт.",
+            "highlight": true,
+            "status": "planned"
+          },
+          {
+            "scope": "yard",
+            "sourceType": "local_publication",
+            "sourceTitle": "Отчёт управы Басманного района за 2023 год",
+            "sourceDate": "2024-01-23",
+            "sourceUrl": "https://www.amom-mmv.ru/assets/files/resolutions/%D0%A6%D0%90%D0%9E/%D0%91%D0%B0%D1%81%D0%BC%D0%B0%D0%BD%D0%BD%D1%8B%D0%B9/municzipalnyij-okrug-basmannyij-reshenie-soveta-deputatov-ot-23.01.2024-%E2%84%96-1-5.pdf#page=3",
+            "demo": false,
+            "kind": "works",
+            "summary": "В отчёте управы за 2023 год эта дворовая территория указана среди объектов, где провели комплексное благоустройство.",
+            "highlight": false,
+            "status": "completed"
+          },
+          {
+            "scope": "yard",
+            "sourceType": "local_publication",
+            "sourceTitle": "Департамент природопользования Москвы — архивный реестр объектов, 2022",
+            "sourceDate": null,
+            "sourceUrl": "https://www.mos.ru/upload/content/files/Prilojenie1pochva2022%2805-09-227_21%29.pdf#page=182",
+            "demo": false,
+            "kind": "passport",
+            "summary": "В редакции городского реестра за 2022 год для территории по этому адресу указан паспорт благоустройства № 193546. Ответственным в тот период указан ГБУ «Жилищник Басманного района».",
+            "highlight": false,
+            "status": "listed"
+          },
+          {
+            "scope": "area",
+            "sourceType": "local_publication",
+            "sourceTitle": "Сайт Мэра Москвы — метро «Бауманская»",
+            "sourceDate": "2026-11-15",
+            "sourceUrl": "https://www.sobyanin.ru/districts/basmanny",
+            "demo": false,
+            "kind": "transport",
+            "summary": "В районе находится станция метро «Бауманская» Арбатско-Покровской линии. В ходе реконструкции 2015 года на станции заменили эскалаторы и обновили инженерное оборудование.",
+            "highlight": true,
+            "dateKind": "checked",
+            "distanceMeters": 109
+          },
+          {
+            "scope": "area",
+            "sourceType": "official_document",
+            "sourceTitle": "Департамент здравоохранения Москвы — реестр зон обслуживания, файл за март 2026 года",
+            "sourceDate": "2026-03-17",
+            "sourceUrl": "https://www.mos.ru/upload/documents/files/4577/2Prilojenie_1_k_prikazy_303_17_03_26.pdf#page=44",
+            "demo": false,
+            "kind": "service",
+            "summary": "Файл реестра зон обслуживания за март 2026 года указывает для этого адреса поликлиники для взрослых — ГБУЗ ГП № 64 филиал № 2 ДЗМ, для детей — ГБУЗ ДГП № 104 филиал № 3 ДЗМ.",
+            "highlight": false,
+            "dateKind": "snapshot"
+          },
+          {
+            "scope": "area",
+            "sourceType": "local_publication",
+            "sourceTitle": "МОСГАЗ — благоустройство сквера «Немецкий рынок»",
+            "sourceDate": "2026-09-08",
+            "sourceUrl": "https://www.mos-gaz.ru/press-service/news-moscow/2026/09/08/10140",
+            "demo": false,
+            "kind": "park",
+            "summary": "В 2026 году обновили сквер «Немецкий рынок» рядом с домами 7 и 7А на Ладожской улице. В сквере оборудовали детскую площадку, уличные тренажёры и отдельную площадку для выгула собак.",
+            "highlight": false,
+            "dateKind": "publication",
+            "distanceMeters": 292
+          },
+          {
+            "scope": "area",
+            "sourceType": "local_publication",
+            "sourceTitle": "Муниципальный округ Басманный — территория и границы",
+            "sourceDate": "2026-11-15",
+            "sourceUrl": "https://basmanvmo.ru/municipalnyy-okrug",
+            "demo": false,
+            "kind": "district",
+            "summary": "Басманный район находится в северо-восточной части Центрального административного округа Москвы. Через район протекает Яуза.",
+            "highlight": false,
+            "dateKind": "checked"
+          },
+          {
+            "scope": "area",
+            "sourceType": "local_publication",
+            "sourceTitle": "Московский паркинг — итоги благоустройства дворов ЦАО",
+            "sourceDate": "2026-10-22",
+            "sourceUrl": "https://parking.mos.ru/news/6885/",
+            "demo": false,
+            "kind": "district_works",
+            "summary": "В 2026 году Басманный район вошёл в число районов ЦАО с наибольшим числом дворов, обновлённых на деньги от платных парковок. Всего в ЦАО по этой программе обновили 48 придомовых территорий.",
+            "highlight": false,
+            "dateKind": "publication"
+          },
+          {
+            "scope": "area",
+            "sourceType": "map",
+            "sourceTitle": "© Участники OpenStreetMap",
+            "sourceDate": "2026-11-15",
+            "sourceUrl": "https://www.openstreetmap.org/node/11977913490",
+            "demo": false,
+            "kind": "fitness_station",
+            "summary": "На карте отмечен объект «Уличные тренажёры». Расстояние по прямой — около 75 м.",
+            "highlight": false,
+            "dateKind": "snapshot",
+            "distanceMeters": 75
+          },
+          {
+            "scope": "area",
+            "sourceType": "map",
+            "sourceTitle": "© Участники OpenStreetMap",
+            "sourceDate": "2026-11-15",
+            "sourceUrl": "https://www.openstreetmap.org/node/242546356",
+            "demo": false,
+            "kind": "subway",
+            "summary": "На карте отмечен объект «Метро «Бауманская»». Расстояние по прямой — около 109 м.",
+            "highlight": false,
+            "dateKind": "snapshot",
+            "distanceMeters": 109
+          },
+          {
+            "scope": "area",
+            "sourceType": "map",
+            "sourceTitle": "© Участники OpenStreetMap",
+            "sourceDate": "2026-11-15",
+            "sourceUrl": "https://www.openstreetmap.org/way/620715927",
+            "demo": false,
+            "kind": "playground",
+            "summary": "На карте отмечен объект «Детская площадка». Расстояние по прямой — около 125 м.",
+            "highlight": false,
+            "dateKind": "snapshot",
+            "distanceMeters": 125
+          }
+        ]
+      }
+    },
+    "dated_works": {
+      "query": "Покровка 35/17с1",
+      "httpStatus": 200,
+      "response": {
+        "status": "ok",
+        "modelStatus": "ok",
+        "address": "Москва, Покровка ул., д. 35/17, стр. 1",
+        "addressId": "gar-66242572",
+        "district": "Басманный район",
+        "addressSource": {
+          "title": "ФНС России · Государственный адресный реестр",
+          "url": "https://www.nalog.gov.ru/opendata/7707329152-fias/",
+          "date": "2026-11-13",
+          "dateKind": "snapshot"
+        },
+        "coverage": {
+          "building": {
+            "status": "ok",
+            "count": 6,
+            "conditionStatus": "documented"
+          },
+          "yard": {
+            "status": "ok",
+            "count": 4,
+            "conditionStatus": "no_data"
+          },
+          "area": {
+            "status": "ok",
+            "count": 9
+          }
+        },
+        "items": [
+          {
+            "scope": "building",
+            "sourceType": "public_record",
+            "sourceTitle": "ГИС ЖКХ — реестр объектов жилищного фонда",
+            "sourceDate": "2026-11-14",
+            "sourceUrl": "https://dom.gosuslugi.ru/#!/house-view?guid=a4348111-208f-4484-9a2e-2a4902e63d0e&typeCode=1",
+            "demo": false,
+            "kind": "condition",
+            "summary": "В карточке ГИС ЖКХ указан статус дома «Исправный».",
+            "highlight": true,
+            "dateKind": "updated"
+          },
+          {
+            "scope": "building",
+            "sourceType": "public_record",
+            "sourceTitle": "ГИС ЖКХ — реестр объектов жилищного фонда",
+            "sourceDate": "2026-11-14",
+            "sourceUrl": "https://dom.gosuslugi.ru/#!/house-view?guid=a4348111-208f-4484-9a2e-2a4902e63d0e&typeCode=1",
+            "demo": false,
+            "kind": "profile",
+            "summary": "В карточке ГИС ЖКХ указан 1895 год постройки.",
+            "highlight": false,
+            "dateKind": "updated"
+          },
+          {
+            "scope": "building",
+            "sourceType": "public_record",
+            "sourceTitle": "ППК ФРТ — многоквартирные дома в программе капремонта (КР 1.1)",
+            "sourceDate": "2026-11-01",
+            "sourceUrl": "https://xn--80adsazqn.xn--p1aee.xn--p1ai/opendata/export/184",
+            "demo": false,
+            "kind": "profile",
+            "summary": "Год ввода дома в эксплуатацию по выгрузке ФРТ — 1895. Этажность (максимум) — 6. Общая площадь здания — 2277 м².",
+            "highlight": false,
+            "dateKind": "snapshot"
+          },
+          {
+            "scope": "building",
+            "sourceType": "public_record",
+            "sourceTitle": "ППК ФРТ — многоквартирные дома в программе капремонта (КР 1.1)",
+            "sourceDate": "2026-11-01",
+            "sourceUrl": "https://xn--80adsazqn.xn--p1aee.xn--p1ai/opendata/export/184",
+            "demo": false,
+            "kind": "repair_program",
+            "summary": "Дата включения дома в региональную программу капремонта — 29.12.2014.",
+            "highlight": false,
+            "dateKind": "snapshot"
+          },
+          {
+            "scope": "building",
+            "sourceType": "public_record",
+            "sourceTitle": "ППК ФРТ — конструктивные элементы и инженерные системы (КР 1.2)",
+            "sourceDate": "2026-11-01",
+            "sourceUrl": "https://xn--80adsazqn.xn--p1aee.xn--p1ai/opendata/export/269",
+            "demo": false,
+            "kind": "facilities",
+            "summary": "Лифты без указанной в реестре даты вывода из эксплуатации (пассажирский лифт — 1). Тип кровли — скатная, из оцинкованной стали.",
+            "highlight": false,
+            "dateKind": "snapshot"
+          },
+          {
+            "scope": "building",
+            "sourceType": "public_record",
+            "sourceTitle": "ППК ФРТ — работы по капитальному ремонту (КР 1.3)",
+            "sourceDate": "2026-11-01",
+            "sourceUrl": "https://xn--80adsazqn.xn--p1aee.xn--p1ai/opendata/export/354",
+            "demo": false,
+            "kind": "repair_plan",
+            "summary": "В программе указан 2032 год (ремонт внутридомовых инженерных сетей электроснабжения; ремонт внутридомовых инженерных систем водоотведения (канализации) (выпуски и сборные трубопроводы); ремонт внутридомовых инженерных систем водоотведения (канализации) (стояки)). Для этих работ в выгрузке нет даты завершения.",
+            "highlight": false,
+            "dateKind": "snapshot"
+          },
+          {
+            "scope": "yard",
+            "sourceType": "local_publication",
+            "sourceTitle": "Отчёт ГБУ «Жилищник Басманного района» за 2025 год",
+            "sourceDate": "2026-01-27",
+            "sourceUrl": "https://basmanvmo.ru/users/media/document/%D0%9E%D1%82%D1%87%D0%B5%D1%82%20%D0%93%D0%91%D0%A3%20%D0%96%D0%B8%D0%BB%D0%B8%D1%89%D0%BD%D0%B8%D0%BA%20%D0%B7%D0%B0%202025%20%D0%B3%D0%BE%D0%B4.pdf#page=6",
+            "demo": false,
+            "kind": "works",
+            "summary": "По годовому отчёту «Жилищника Басманного района», в этом дворе провели комплексное благоустройство в 2025 году.",
+            "highlight": true,
+            "status": "completed"
+          },
+          {
+            "scope": "yard",
+            "sourceType": "local_publication",
+            "sourceTitle": "Мой район — благоустройство дворов на Покровке",
+            "sourceDate": "2025-09-03",
+            "sourceUrl": "https://mr.moscow/speczialisty-zavershili-blagoustrojstvo-dvorovyh-territorij-na-pokrovke/",
+            "demo": false,
+            "kind": "works",
+            "summary": "К сентябрю 2025 года во дворах обновили пешеходные дорожки и освещение, высадили тополя и восстановили газоны. В зоне отдыха реконструировали фонтан.",
+            "highlight": false,
+            "status": "completed"
+          },
+          {
+            "scope": "yard",
+            "sourceType": "local_publication",
+            "sourceTitle": "Решение Совета депутатов Басманного № 3/1",
+            "sourceDate": "2024-02-27",
+            "sourceUrl": "https://www.amom-mmv.ru/assets/files/resolutions/%D0%A6%D0%90%D0%9E/%D0%91%D0%B0%D1%81%D0%BC%D0%B0%D0%BD%D0%BD%D1%8B%D0%B9/municzipalnyij-okrug-basmannyij-reshenie-soveta-deputatov-ot-27.02.2024-%E2%84%96-3-1.pdf#page=8",
+            "demo": false,
+            "kind": "works",
+            "summary": "В перечень выборочного поддерживающего ремонта на 2024 год включили эту дворовую территорию.",
+            "highlight": false,
+            "status": "planned"
+          },
+          {
+            "scope": "yard",
+            "sourceType": "local_publication",
+            "sourceTitle": "Департамент природопользования Москвы — архивный реестр объектов, 2022",
+            "sourceDate": null,
+            "sourceUrl": "https://www.mos.ru/upload/content/files/Prilojenie1pochva2022%2805-09-227_21%29.pdf#page=180",
+            "demo": false,
+            "kind": "passport",
+            "summary": "В редакции городского реестра за 2022 год для территории по этому адресу указан паспорт благоустройства № 187323. Ответственным в тот период указан ГБУ «Жилищник Басманного района».",
+            "highlight": false,
+            "status": "listed"
+          },
+          {
+            "scope": "area",
+            "sourceType": "map",
+            "sourceTitle": "© Участники OpenStreetMap",
+            "sourceDate": "2026-11-15",
+            "sourceUrl": "https://www.openstreetmap.org/way/98018457",
+            "demo": false,
+            "kind": "playground",
+            "summary": "На карте отмечен объект «Детская площадка». Расстояние по прямой — около 39 м.",
+            "highlight": true,
+            "dateKind": "snapshot",
+            "distanceMeters": 39
+          },
+          {
+            "scope": "area",
+            "sourceType": "official_document",
+            "sourceTitle": "Департамент здравоохранения Москвы — реестр зон обслуживания, файл за март 2026 года",
+            "sourceDate": "2026-03-17",
+            "sourceUrl": "https://www.mos.ru/upload/documents/files/4577/2Prilojenie_1_k_prikazy_303_17_03_26.pdf#page=250",
+            "demo": false,
+            "kind": "service",
+            "summary": "Файл реестра зон обслуживания за март 2026 года указывает для этого адреса поликлиники для взрослых — ГБУЗ ГП № 5 ДЗМ, для детей — ГБУЗ ДГП № 104 филиал № 1 ДЗМ.",
+            "highlight": false,
+            "dateKind": "snapshot"
+          },
+          {
+            "scope": "area",
+            "sourceType": "local_publication",
+            "sourceTitle": "Сайт Мэра Москвы — итоги благоустройства в ЦАО",
+            "sourceDate": "2026-11-05",
+            "sourceUrl": "https://www.sobyanin.ru/itogi-blagoustroistva-2026-tsentralnyi-okrug",
+            "demo": false,
+            "kind": "park",
+            "summary": "В 2025 году в Басманном районе привели в порядок Милютинский сад на Покровском бульваре.",
+            "highlight": false,
+            "dateKind": "publication",
+            "distanceMeters": 632
+          },
+          {
+            "scope": "area",
+            "sourceType": "local_publication",
+            "sourceTitle": "Комплексное развитие территорий Москвы — транспорт у Верхней Сыромятнической",
+            "sourceDate": "2026-03-06",
+            "sourceUrl": "https://krt.mos.ru/news/v-basmannom-rayone-blagodarya-proektu-krt-poyavitsya-obshchestvenno-delovoe-prostranstvo/",
+            "demo": false,
+            "kind": "transport",
+            "summary": "Пересадочный узел у Курского вокзала включает станции метро «Курская» и «Чкаловская», а также станцию Курская диаметров МЦД-2 и МЦД-4.",
+            "highlight": false,
+            "dateKind": "publication",
+            "distanceMeters": 714
+          },
+          {
+            "scope": "area",
+            "sourceType": "local_publication",
+            "sourceTitle": "Московский метрополитен — справочник станции «Красные Ворота»",
+            "sourceDate": "2026-11-15",
+            "sourceUrl": "https://www.mosmetro.ru/passengers/information/stations/13",
+            "demo": false,
+            "kind": "transport",
+            "summary": "Станция метро «Красные Ворота» находится на Сокольнической линии. Выход № 2 ведёт к Новой Басманной и Каланчёвской улицам.",
+            "highlight": false,
+            "dateKind": "checked",
+            "distanceMeters": 860
+          },
+          {
+            "scope": "area",
+            "sourceType": "local_publication",
+            "sourceTitle": "Муниципальный округ Басманный — территория и границы",
+            "sourceDate": "2026-11-15",
+            "sourceUrl": "https://basmanvmo.ru/municipalnyy-okrug",
+            "demo": false,
+            "kind": "district",
+            "summary": "Басманный район находится в северо-восточной части Центрального административного округа Москвы. Через район протекает Яуза.",
+            "highlight": false,
+            "dateKind": "checked"
+          },
+          {
+            "scope": "area",
+            "sourceType": "local_publication",
+            "sourceTitle": "Московский паркинг — итоги благоустройства дворов ЦАО",
+            "sourceDate": "2026-10-22",
+            "sourceUrl": "https://parking.mos.ru/news/6885/",
+            "demo": false,
+            "kind": "district_works",
+            "summary": "В 2026 году Басманный район вошёл в число районов ЦАО с наибольшим числом дворов, обновлённых на деньги от платных парковок. Всего в ЦАО по этой программе обновили 48 придомовых территорий.",
+            "highlight": false,
+            "dateKind": "publication"
+          },
+          {
+            "scope": "area",
+            "sourceType": "map",
+            "sourceTitle": "© Участники OpenStreetMap",
+            "sourceDate": "2026-11-15",
+            "sourceUrl": "https://www.openstreetmap.org/way/438429430",
+            "demo": false,
+            "kind": "pitch",
+            "summary": "На карте отмечен объект «Спортивная площадка». Расстояние по прямой — около 140 м.",
+            "highlight": false,
+            "dateKind": "snapshot",
+            "distanceMeters": 140
+          },
+          {
+            "scope": "area",
+            "sourceType": "map",
+            "sourceTitle": "© Участники OpenStreetMap",
+            "sourceDate": "2026-11-15",
+            "sourceUrl": "https://www.openstreetmap.org/way/209447996",
+            "demo": false,
+            "kind": "park",
+            "summary": "На карте отмечен объект «Парк или сквер». Расстояние по прямой — около 164 м.",
+            "highlight": false,
+            "dateKind": "snapshot",
+            "distanceMeters": 164
+          }
+        ]
+      }
+    },
+    "dated_yard_observation": {
+      "query": "Москва, Земляной Вал ул., д. 27, стр. 1",
+      "httpStatus": 200,
+      "response": {
+        "status": "ok",
+        "modelStatus": "ok",
+        "address": "Москва, Земляной Вал ул., д. 27, стр. 1",
+        "addressId": "gar-21526475",
+        "district": "Басманный район",
+        "addressSource": {
+          "title": "ФНС России · Государственный адресный реестр",
+          "url": "https://www.nalog.gov.ru/opendata/7707329152-fias/",
+          "date": "2026-11-13",
+          "dateKind": "snapshot"
+        },
+        "coverage": {
+          "building": {
+            "status": "ok",
+            "count": 7,
+            "conditionStatus": "documented"
+          },
+          "yard": {
+            "status": "ok",
+            "count": 4,
+            "conditionStatus": "documented"
+          },
+          "area": {
+            "status": "ok",
+            "count": 9
+          }
+        },
+        "items": [
+          {
+            "scope": "building",
+            "sourceType": "public_record",
+            "sourceTitle": "ППК ФРТ — работы по капитальному ремонту (КР 1.3)",
+            "sourceDate": "2026-11-01",
+            "sourceUrl": "https://xn--80adsazqn.xn--p1aee.xn--p1ai/opendata/export/354",
+            "demo": false,
+            "kind": "repair",
+            "summary": "В выгрузке указано фактическое завершение работ 27.12.2021 (ремонт внутридомовых инженерных сетей электроснабжения; ремонт подъездов, направленный на восстановление их надлежащего состояния и проводимый при выполнении иных работ).",
+            "highlight": true,
+            "dateKind": "snapshot"
+          },
+          {
+            "scope": "building",
+            "sourceType": "public_record",
+            "sourceTitle": "ГИС ЖКХ — реестр объектов жилищного фонда",
+            "sourceDate": "2026-11-14",
+            "sourceUrl": "https://dom.gosuslugi.ru/#!/house-view?guid=c36cd724-a4a4-4ef6-8560-21c9d72f3def&typeCode=1",
+            "demo": false,
+            "kind": "condition",
+            "summary": "В карточке ГИС ЖКХ указан статус дома «Исправный».",
+            "highlight": false,
+            "dateKind": "updated"
+          },
+          {
+            "scope": "building",
+            "sourceType": "public_record",
+            "sourceTitle": "ГИС ЖКХ — реестр объектов жилищного фонда",
+            "sourceDate": "2026-11-14",
+            "sourceUrl": "https://dom.gosuslugi.ru/#!/house-view?guid=c36cd724-a4a4-4ef6-8560-21c9d72f3def&typeCode=1",
+            "demo": false,
+            "kind": "profile",
+            "summary": "В карточке ГИС ЖКХ указан 1935 год постройки.",
+            "highlight": false,
+            "dateKind": "updated"
+          },
+          {
+            "scope": "building",
+            "sourceType": "public_record",
+            "sourceTitle": "ППК ФРТ — многоквартирные дома в программе капремонта (КР 1.1)",
+            "sourceDate": "2026-11-01",
+            "sourceUrl": "https://xn--80adsazqn.xn--p1aee.xn--p1ai/opendata/export/184",
+            "demo": false,
+            "kind": "profile",
+            "summary": "Год ввода дома в эксплуатацию по выгрузке ФРТ — 1935. Этажность (максимум) — 8. Общая площадь здания — 6619 м².",
+            "highlight": false,
+            "dateKind": "snapshot"
+          },
+          {
+            "scope": "building",
+            "sourceType": "public_record",
+            "sourceTitle": "ППК ФРТ — многоквартирные дома в программе капремонта (КР 1.1)",
+            "sourceDate": "2026-11-01",
+            "sourceUrl": "https://xn--80adsazqn.xn--p1aee.xn--p1ai/opendata/export/184",
+            "demo": false,
+            "kind": "repair_program",
+            "summary": "Дата включения дома в региональную программу капремонта — 29.12.2014.",
+            "highlight": false,
+            "dateKind": "snapshot"
+          },
+          {
+            "scope": "building",
+            "sourceType": "public_record",
+            "sourceTitle": "ППК ФРТ — конструктивные элементы и инженерные системы (КР 1.2)",
+            "sourceDate": "2026-11-01",
+            "sourceUrl": "https://xn--80adsazqn.xn--p1aee.xn--p1ai/opendata/export/269",
+            "demo": false,
+            "kind": "facilities",
+            "summary": "Лифты без указанной в реестре даты вывода из эксплуатации (грузовой лифт — 2; пассажирский лифт — 3). Тип кровли — скатная, из оцинкованной стали.",
+            "highlight": false,
+            "dateKind": "snapshot"
+          },
+          {
+            "scope": "building",
+            "sourceType": "public_record",
+            "sourceTitle": "ППК ФРТ — работы по капитальному ремонту (КР 1.3)",
+            "sourceDate": "2026-11-01",
+            "sourceUrl": "https://xn--80adsazqn.xn--p1aee.xn--p1ai/opendata/export/354",
+            "demo": false,
+            "kind": "repair_plan",
+            "summary": "В программе указан 2029 год (ремонт внутридомовых инженерных систем водоотведения (канализации) (выпуски и сборные трубопроводы); ремонт внутридомовых инженерных систем холодного водоснабжения (стояки); ремонт или замена мусоропровода). Для этих работ в выгрузке нет даты завершения.",
+            "highlight": false,
+            "dateKind": "snapshot"
+          },
+          {
+            "scope": "yard",
+            "sourceType": "local_publication",
+            "sourceTitle": "Басманное самоуправление — наблюдения при обходе",
+            "sourceDate": "2026-08-21",
+            "sourceUrl": "https://t.me/basmannoesamoupravlenie/11896",
+            "demo": false,
+            "kind": "condition",
+            "summary": "На обходе общего двора 14 августа 2026 года «Басманное самоуправление» отметило уборку, подстриженную изгородь и промытую контейнерную площадку. Участники отдельно сообщили о замечаниях к чистоте баков.",
+            "highlight": true,
+            "status": "observed"
+          },
+          {
+            "scope": "yard",
+            "sourceType": "local_publication",
+            "sourceTitle": "Решение Совета депутатов Басманного № 12/2",
+            "sourceDate": "2026-10-27",
+            "sourceUrl": "https://www.amom-mmv.ru/assets/files/resolutions/%D0%A6%D0%90%D0%9E/%D0%91%D0%B0%D1%81%D0%BC%D0%B0%D0%BD%D0%BD%D1%8B%D0%B9/%D0%BC%D1%83%D0%BD%D0%B8%D1%86%D0%B8%D0%BF%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9-%D0%BE%D0%BA%D1%80%D1%83%D0%B3-%D0%B1%D0%B0%D1%81%D0%BC%D0%B0%D0%BD%D0%BD%D1%8B%D0%B9-%D1%80%D0%B5%D1%88%D0%B5%D0%BD%D0%B8%D0%B5-%D1%81%D0%BE%D0%B2%D0%B5%D1%82%D0%B0-%D0%B4%D0%B5%D0%BF%D1%83%D1%82%D0%B0%D1%82%D0%BE%D0%B2-%D0%BE%D1%82-27.10.2026-%E2%84%96-12-2.pdf#page=4",
+            "demo": false,
+            "kind": "works",
+            "summary": "В утверждённом перечне на 2026 год для двора указан выборочный поддерживающий ремонт.",
+            "highlight": false,
+            "status": "planned"
+          },
+          {
+            "scope": "yard",
+            "sourceType": "local_publication",
+            "sourceTitle": "Решение Совета депутатов Басманного № 3/1",
+            "sourceDate": "2024-02-27",
+            "sourceUrl": "https://www.amom-mmv.ru/assets/files/resolutions/%D0%A6%D0%90%D0%9E/%D0%91%D0%B0%D1%81%D0%BC%D0%B0%D0%BD%D0%BD%D1%8B%D0%B9/municzipalnyij-okrug-basmannyij-reshenie-soveta-deputatov-ot-27.02.2024-%E2%84%96-3-1.pdf#page=10",
+            "demo": false,
+            "kind": "works",
+            "summary": "В перечень выборочного поддерживающего ремонта на 2024 год включили эту дворовую территорию.",
+            "highlight": false,
+            "status": "planned"
+          },
+          {
+            "scope": "yard",
+            "sourceType": "local_publication",
+            "sourceTitle": "Департамент природопользования Москвы — архивный реестр объектов, 2022",
+            "sourceDate": null,
+            "sourceUrl": "https://www.mos.ru/upload/content/files/Prilojenie1pochva2022%2805-09-227_21%29.pdf#page=176",
+            "demo": false,
+            "kind": "passport",
+            "summary": "В редакции городского реестра за 2022 год для территории по этому адресу указан паспорт благоустройства № 163756. Ответственным в тот период указан ГБУ «Жилищник Басманного района».",
+            "highlight": false,
+            "status": "listed"
+          },
+          {
+            "scope": "area",
+            "sourceType": "map",
+            "sourceTitle": "© Участники OpenStreetMap",
+            "sourceDate": "2026-11-15",
+            "sourceUrl": "https://www.openstreetmap.org/way/1099930030",
+            "demo": false,
+            "kind": "dog_park",
+            "summary": "На карте отмечен объект «Площадка для собак». Расстояние по прямой — около 64 м.",
+            "highlight": true,
+            "dateKind": "snapshot",
+            "distanceMeters": 64
+          },
+          {
+            "scope": "area",
+            "sourceType": "official_document",
+            "sourceTitle": "Департамент здравоохранения Москвы — реестр зон обслуживания, файл за март 2026 года",
+            "sourceDate": "2026-03-17",
+            "sourceUrl": "https://www.mos.ru/upload/documents/files/4577/2Prilojenie_1_k_prikazy_303_17_03_26.pdf#page=253",
+            "demo": false,
+            "kind": "service",
+            "summary": "Файл реестра зон обслуживания за март 2026 года указывает для этого адреса поликлиники для взрослых — ГБУЗ ГП № 46 филиал № 1 ДЗМ, для детей — ГБУЗ ДГП № 104 филиал № 1 ДЗМ.",
+            "highlight": false,
+            "dateKind": "snapshot"
+          },
+          {
+            "scope": "area",
+            "sourceType": "local_publication",
+            "sourceTitle": "Комплексное развитие территорий Москвы — транспорт у Верхней Сыромятнической",
+            "sourceDate": "2026-03-06",
+            "sourceUrl": "https://krt.mos.ru/news/v-basmannom-rayone-blagodarya-proektu-krt-poyavitsya-obshchestvenno-delovoe-prostranstvo/",
+            "demo": false,
+            "kind": "transport",
+            "summary": "Пересадочный узел у Курского вокзала включает станции метро «Курская» и «Чкаловская», а также станцию Курская диаметров МЦД-2 и МЦД-4.",
+            "highlight": false,
+            "dateKind": "publication",
+            "distanceMeters": 212
+          },
+          {
+            "scope": "area",
+            "sourceType": "local_publication",
+            "sourceTitle": "Комплексное развитие территорий Москвы — проект на Верхней Сыромятнической",
+            "sourceDate": "2026-03-06",
+            "sourceUrl": "https://krt.mos.ru/news/v-basmannom-rayone-blagodarya-proektu-krt-poyavitsya-obshchestvenno-delovoe-prostranstvo/",
+            "demo": false,
+            "kind": "planning",
+            "summary": "В марте 2026 года город сообщил о публикации проекта комплексного развития двух участков на Верхней Сыромятнической улице, владение 7. В опубликованном проекте предусмотрено общественно-деловое пространство.",
+            "highlight": false,
+            "dateKind": "publication",
+            "distanceMeters": 514
+          },
+          {
+            "scope": "area",
+            "sourceType": "local_publication",
+            "sourceTitle": "Сайт Мэра Москвы — итоги благоустройства в ЦАО",
+            "sourceDate": "2026-11-05",
+            "sourceUrl": "https://www.sobyanin.ru/itogi-blagoustroistva-2026-tsentralnyi-okrug",
+            "demo": false,
+            "kind": "park",
+            "summary": "В 2025 году в Басманном районе привели в порядок Милютинский сад на Покровском бульваре.",
+            "highlight": false,
+            "dateKind": "publication",
+            "distanceMeters": 796
+          },
+          {
+            "scope": "area",
+            "sourceType": "local_publication",
+            "sourceTitle": "Муниципальный округ Басманный — территория и границы",
+            "sourceDate": "2026-11-15",
+            "sourceUrl": "https://basmanvmo.ru/municipalnyy-okrug",
+            "demo": false,
+            "kind": "district",
+            "summary": "Басманный район находится в северо-восточной части Центрального административного округа Москвы. Через район протекает Яуза.",
+            "highlight": false,
+            "dateKind": "checked"
+          },
+          {
+            "scope": "area",
+            "sourceType": "local_publication",
+            "sourceTitle": "Московский паркинг — итоги благоустройства дворов ЦАО",
+            "sourceDate": "2026-10-22",
+            "sourceUrl": "https://parking.mos.ru/news/6885/",
+            "demo": false,
+            "kind": "district_works",
+            "summary": "В 2026 году Басманный район вошёл в число районов ЦАО с наибольшим числом дворов, обновлённых на деньги от платных парковок. Всего в ЦАО по этой программе обновили 48 придомовых территорий.",
+            "highlight": false,
+            "dateKind": "publication"
+          },
+          {
+            "scope": "area",
+            "sourceType": "map",
+            "sourceTitle": "© Участники OpenStreetMap",
+            "sourceDate": "2026-11-15",
+            "sourceUrl": "https://www.openstreetmap.org/way/548977491",
+            "demo": false,
+            "kind": "pitch",
+            "summary": "На карте отмечен объект «Спортивная площадка». Расстояние по прямой — около 86 м.",
+            "highlight": false,
+            "dateKind": "snapshot",
+            "distanceMeters": 86
+          },
+          {
+            "scope": "area",
+            "sourceType": "map",
+            "sourceTitle": "© Участники OpenStreetMap",
+            "sourceDate": "2026-11-15",
+            "sourceUrl": "https://www.openstreetmap.org/way/548977490",
+            "demo": false,
+            "kind": "playground",
+            "summary": "На карте отмечен объект «Детская площадка». Расстояние по прямой — около 107 м.",
+            "highlight": false,
+            "dateKind": "snapshot",
+            "distanceMeters": 107
+          }
+        ]
+      }
+    },
+    "street_without_building_details": {
+      "query": "Нижняя Красносельская 35",
+      "httpStatus": 422,
+      "response": {
+        "error": "address_requires_detail",
+        "suggestions": [
+          "Москва, Нижняя Красносельская ул., д. 35, стр. 1",
+          "Москва, Нижняя Красносельская ул., д. 35, стр. 1А",
+          "Москва, Нижняя Красносельская ул., д. 35, стр. 2",
+          "Москва, Нижняя Красносельская ул., д. 35, стр. 23",
+          "Москва, Нижняя Красносельская ул., д. 35, стр. 24",
+          "Москва, Нижняя Красносельская ул., д. 35, стр. 25",
+          "Москва, Нижняя Красносельская ул., д. 35, стр. 3",
+          "Москва, Нижняя Красносельская ул., д. 35, стр. 34",
+          "Москва, Нижняя Красносельская ул., д. 35, стр. 48",
+          "Москва, Нижняя Красносельская ул., д. 35, стр. 49"
+        ]
+      }
+    },
+    "exact_building": {
+      "query": "Нижняя Красносельская 35с1",
+      "httpStatus": 200,
+      "response": {
+        "status": "ok",
+        "modelStatus": "ok",
+        "address": "Москва, Нижняя Красносельская ул., д. 35, стр. 1",
+        "addressId": "gar-80973368",
+        "district": "Басманный район",
+        "addressSource": {
+          "title": "ФНС России · Государственный адресный реестр",
+          "url": "https://www.nalog.gov.ru/opendata/7707329152-fias/",
+          "date": "2026-11-13",
+          "dateKind": "snapshot"
+        },
+        "coverage": {
+          "building": {
+            "status": "ok",
+            "count": 1,
+            "conditionStatus": "no_data"
+          },
+          "yard": {
+            "status": "no_data",
+            "count": 0,
+            "conditionStatus": "no_data"
+          },
+          "area": {
+            "status": "ok",
+            "count": 6
+          }
+        },
+        "items": [
+          {
+            "scope": "building",
+            "sourceType": "map",
+            "sourceTitle": "© Участники OpenStreetMap",
+            "sourceDate": "2026-11-15",
+            "sourceUrl": "https://www.openstreetmap.org/way/60903184",
+            "demo": false,
+            "kind": "map_profile",
+            "summary": "В OpenStreetMap здание отмечено как жилое. В записи указано число этажей — 6.",
+            "highlight": true,
+            "dateKind": "snapshot"
+          },
+          {
+            "scope": "area",
+            "sourceType": "local_publication",
+            "sourceTitle": "Сайт Мэра Москвы — метро «Бауманская»",
+            "sourceDate": "2026-11-15",
+            "sourceUrl": "https://www.sobyanin.ru/districts/basmanny",
+            "demo": false,
+            "kind": "transport",
+            "summary": "В районе находится станция метро «Бауманская» Арбатско-Покровской линии. В ходе реконструкции 2015 года на станции заменили эскалаторы и обновили инженерное оборудование.",
+            "highlight": true,
+            "dateKind": "checked",
+            "distanceMeters": 641
+          },
+          {
+            "scope": "area",
+            "sourceType": "local_publication",
+            "sourceTitle": "Муниципальный округ Басманный — территория и границы",
+            "sourceDate": "2026-11-15",
+            "sourceUrl": "https://basmanvmo.ru/municipalnyy-okrug",
+            "demo": false,
+            "kind": "district",
+            "summary": "Басманный район находится в северо-восточной части Центрального административного округа Москвы. Через район протекает Яуза.",
+            "highlight": false,
+            "dateKind": "checked"
+          },
+          {
+            "scope": "area",
+            "sourceType": "local_publication",
+            "sourceTitle": "Московский паркинг — итоги благоустройства дворов ЦАО",
+            "sourceDate": "2026-10-22",
+            "sourceUrl": "https://parking.mos.ru/news/6885/",
+            "demo": false,
+            "kind": "district_works",
+            "summary": "В 2026 году Басманный район вошёл в число районов ЦАО с наибольшим числом дворов, обновлённых на деньги от платных парковок. Всего в ЦАО по этой программе обновили 48 придомовых территорий.",
+            "highlight": false,
+            "dateKind": "publication"
+          },
+          {
+            "scope": "area",
+            "sourceType": "map",
+            "sourceTitle": "© Участники OpenStreetMap",
+            "sourceDate": "2026-11-15",
+            "sourceUrl": "https://www.openstreetmap.org/relation/15322782",
+            "demo": false,
+            "kind": "pitch",
+            "summary": "На карте отмечен объект «Skate Office». Расстояние по прямой — около 189 м.",
+            "highlight": false,
+            "dateKind": "snapshot",
+            "distanceMeters": 189
+          },
+          {
+            "scope": "area",
+            "sourceType": "map",
+            "sourceTitle": "© Участники OpenStreetMap",
+            "sourceDate": "2026-11-15",
+            "sourceUrl": "https://www.openstreetmap.org/way/583795226",
+            "demo": false,
+            "kind": "playground",
+            "summary": "На карте отмечен объект «Детская площадка». Расстояние по прямой — около 315 м.",
+            "highlight": false,
+            "dateKind": "snapshot",
+            "distanceMeters": 315
+          },
+          {
+            "scope": "area",
+            "sourceType": "map",
+            "sourceTitle": "© Участники OpenStreetMap",
+            "sourceDate": "2026-11-15",
+            "sourceUrl": "https://www.openstreetmap.org/way/377646251",
+            "demo": false,
+            "kind": "fitness_station",
+            "summary": "На карте отмечен объект «Уличные тренажёры». Расстояние по прямой — около 345 м.",
+            "highlight": false,
+            "dateKind": "snapshot",
+            "distanceMeters": 345
+          }
+        ]
+      }
+    },
+    "another_structure": {
+      "query": "Нижняя Красносельская 35с2",
+      "httpStatus": 200,
+      "response": {
+        "status": "ok",
+        "modelStatus": "ok",
+        "address": "Москва, Нижняя Красносельская ул., д. 35, стр. 2",
+        "addressId": "gar-81013929",
+        "district": "Басманный район",
+        "addressSource": {
+          "title": "ФНС России · Государственный адресный реестр",
+          "url": "https://www.nalog.gov.ru/opendata/7707329152-fias/",
+          "date": "2026-11-13",
+          "dateKind": "snapshot"
+        },
+        "coverage": {
+          "building": {
+            "status": "ok",
+            "count": 1,
+            "conditionStatus": "no_data"
+          },
+          "yard": {
+            "status": "no_data",
+            "count": 0,
+            "conditionStatus": "no_data"
+          },
+          "area": {
+            "status": "ok",
+            "count": 7
+          }
+        },
+        "items": [
+          {
+            "scope": "building",
+            "sourceType": "map",
+            "sourceTitle": "© Участники OpenStreetMap",
+            "sourceDate": "2026-11-15",
+            "sourceUrl": "https://www.openstreetmap.org/way/879757020",
+            "demo": false,
+            "kind": "map_profile",
+            "summary": "В OpenStreetMap здание отмечено как жилое. В записи указано число этажей — 7.",
+            "highlight": true,
+            "dateKind": "snapshot"
+          },
+          {
+            "scope": "area",
+            "sourceType": "local_publication",
+            "sourceTitle": "МОСГАЗ — благоустройство сквера «Немецкий рынок»",
+            "sourceDate": "2026-09-08",
+            "sourceUrl": "https://www.mos-gaz.ru/press-service/news-moscow/2026/09/08/10140",
+            "demo": false,
+            "kind": "park",
+            "summary": "В 2026 году обновили сквер «Немецкий рынок» рядом с домами 7 и 7А на Ладожской улице. В сквере оборудовали детскую площадку, уличные тренажёры и отдельную площадку для выгула собак.",
+            "highlight": true,
+            "dateKind": "publication",
+            "distanceMeters": 812
+          },
+          {
+            "scope": "area",
+            "sourceType": "local_publication",
+            "sourceTitle": "Сайт Мэра Москвы — метро «Бауманская»",
+            "sourceDate": "2026-11-15",
+            "sourceUrl": "https://www.sobyanin.ru/districts/basmanny",
+            "demo": false,
+            "kind": "transport",
+            "summary": "В районе находится станция метро «Бауманская» Арбатско-Покровской линии. В ходе реконструкции 2015 года на станции заменили эскалаторы и обновили инженерное оборудование.",
+            "highlight": false,
+            "dateKind": "checked",
+            "distanceMeters": 599
+          },
+          {
+            "scope": "area",
+            "sourceType": "local_publication",
+            "sourceTitle": "Муниципальный округ Басманный — территория и границы",
+            "sourceDate": "2026-11-15",
+            "sourceUrl": "https://basmanvmo.ru/municipalnyy-okrug",
+            "demo": false,
+            "kind": "district",
+            "summary": "Басманный район находится в северо-восточной части Центрального административного округа Москвы. Через район протекает Яуза.",
+            "highlight": false,
+            "dateKind": "checked"
+          },
+          {
+            "scope": "area",
+            "sourceType": "local_publication",
+            "sourceTitle": "Московский паркинг — итоги благоустройства дворов ЦАО",
+            "sourceDate": "2026-10-22",
+            "sourceUrl": "https://parking.mos.ru/news/6885/",
+            "demo": false,
+            "kind": "district_works",
+            "summary": "В 2026 году Басманный район вошёл в число районов ЦАО с наибольшим числом дворов, обновлённых на деньги от платных парковок. Всего в ЦАО по этой программе обновили 48 придомовых территорий.",
+            "highlight": false,
+            "dateKind": "publication"
+          },
+          {
+            "scope": "area",
+            "sourceType": "map",
+            "sourceTitle": "© Участники OpenStreetMap",
+            "sourceDate": "2026-11-15",
+            "sourceUrl": "https://www.openstreetmap.org/relation/15322782",
+            "demo": false,
+            "kind": "pitch",
+            "summary": "На карте отмечен объект «Skate Office». Расстояние по прямой — около 167 м.",
+            "highlight": false,
+            "dateKind": "snapshot",
+            "distanceMeters": 167
+          },
+          {
+            "scope": "area",
+            "sourceType": "map",
+            "sourceTitle": "© Участники OpenStreetMap",
+            "sourceDate": "2026-11-15",
+            "sourceUrl": "https://www.openstreetmap.org/way/583795226",
+            "demo": false,
+            "kind": "playground",
+            "summary": "На карте отмечен объект «Детская площадка». Расстояние по прямой — около 269 м.",
+            "highlight": false,
+            "dateKind": "snapshot",
+            "distanceMeters": 269
+          },
+          {
+            "scope": "area",
+            "sourceType": "map",
+            "sourceTitle": "© Участники OpenStreetMap",
+            "sourceDate": "2026-11-15",
+            "sourceUrl": "https://www.openstreetmap.org/way/377646251",
+            "demo": false,
+            "kind": "fitness_station",
+            "summary": "На карте отмечен объект «Уличные тренажёры». Расстояние по прямой — около 320 м.",
+            "highlight": false,
+            "dateKind": "snapshot",
+            "distanceMeters": 320
+          }
+        ]
+      }
+    },
+    "sparse_yard": {
+      "query": "Казарменный переулок, 8",
+      "httpStatus": 200,
+      "response": {
+        "status": "ok",
+        "modelStatus": "ok",
+        "address": "Москва, Казарменный переулок, 8",
+        "addressId": "osm-way/40445977",
+        "district": "Басманный район",
+        "addressSource": {
+          "title": "© Участники OpenStreetMap",
+          "url": "https://www.openstreetmap.org/way/40445977",
+          "date": "2026-11-15",
+          "dateKind": "snapshot"
+        },
+        "coverage": {
+          "building": {
+            "status": "ok",
+            "count": 1,
+            "conditionStatus": "no_data"
+          },
+          "yard": {
+            "status": "no_data",
+            "count": 0,
+            "conditionStatus": "no_data"
+          },
+          "area": {
+            "status": "ok",
+            "count": 7
+          }
+        },
+        "items": [
+          {
+            "scope": "building",
+            "sourceType": "map",
+            "sourceTitle": "© Участники OpenStreetMap",
+            "sourceDate": "2026-11-15",
+            "sourceUrl": "https://www.openstreetmap.org/way/40445977",
+            "demo": false,
+            "kind": "map_profile",
+            "summary": "В OpenStreetMap здание отмечено как жилое. В записи указано число этажей — 6.",
+            "highlight": true,
+            "dateKind": "snapshot"
+          },
+          {
+            "scope": "area",
+            "sourceType": "map",
+            "sourceTitle": "© Участники OpenStreetMap",
+            "sourceDate": "2026-11-15",
+            "sourceUrl": "https://www.openstreetmap.org/way/565161252",
+            "demo": false,
+            "kind": "playground",
+            "summary": "На карте отмечен объект «Детская площадка». Расстояние по прямой — около 53 м.",
+            "highlight": true,
+            "dateKind": "snapshot",
+            "distanceMeters": 53
+          },
+          {
+            "scope": "area",
+            "sourceType": "local_publication",
+            "sourceTitle": "Сайт Мэра Москвы — итоги благоустройства в ЦАО",
+            "sourceDate": "2026-11-05",
+            "sourceUrl": "https://www.sobyanin.ru/itogi-blagoustroistva-2026-tsentralnyi-okrug",
+            "demo": false,
+            "kind": "park",
+            "summary": "В 2025 году в Басманном районе привели в порядок Милютинский сад на Покровском бульваре.",
+            "highlight": false,
+            "dateKind": "publication",
+            "distanceMeters": 252
+          },
+          {
+            "scope": "area",
+            "sourceType": "local_publication",
+            "sourceTitle": "Комплексное развитие территорий Москвы — транспорт у Верхней Сыромятнической",
+            "sourceDate": "2026-03-06",
+            "sourceUrl": "https://krt.mos.ru/news/v-basmannom-rayone-blagodarya-proektu-krt-poyavitsya-obshchestvenno-delovoe-prostranstvo/",
+            "demo": false,
+            "kind": "transport",
+            "summary": "Пересадочный узел у Курского вокзала включает станции метро «Курская» и «Чкаловская», а также станцию Курская диаметров МЦД-2 и МЦД-4.",
+            "highlight": false,
+            "dateKind": "publication",
+            "distanceMeters": 549
+          },
+          {
+            "scope": "area",
+            "sourceType": "local_publication",
+            "sourceTitle": "Муниципальный округ Басманный — территория и границы",
+            "sourceDate": "2026-11-15",
+            "sourceUrl": "https://basmanvmo.ru/municipalnyy-okrug",
+            "demo": false,
+            "kind": "district",
+            "summary": "Басманный район находится в северо-восточной части Центрального административного округа Москвы. Через район протекает Яуза.",
+            "highlight": false,
+            "dateKind": "checked"
+          },
+          {
+            "scope": "area",
+            "sourceType": "local_publication",
+            "sourceTitle": "Московский паркинг — итоги благоустройства дворов ЦАО",
+            "sourceDate": "2026-10-22",
+            "sourceUrl": "https://parking.mos.ru/news/6885/",
+            "demo": false,
+            "kind": "district_works",
+            "summary": "В 2026 году Басманный район вошёл в число районов ЦАО с наибольшим числом дворов, обновлённых на деньги от платных парковок. Всего в ЦАО по этой программе обновили 48 придомовых территорий.",
+            "highlight": false,
+            "dateKind": "publication"
+          },
+          {
+            "scope": "area",
+            "sourceType": "map",
+            "sourceTitle": "© Участники OpenStreetMap",
+            "sourceDate": "2026-11-15",
+            "sourceUrl": "https://www.openstreetmap.org/relation/1712988",
+            "demo": false,
+            "kind": "park",
+            "summary": "На карте отмечен объект «Парк или сквер». Расстояние по прямой — около 206 м.",
+            "highlight": false,
+            "dateKind": "snapshot",
+            "distanceMeters": 206
+          },
+          {
+            "scope": "area",
+            "sourceType": "map",
+            "sourceTitle": "© Участники OpenStreetMap",
+            "sourceDate": "2026-11-15",
+            "sourceUrl": "https://www.openstreetmap.org/way/474216314",
+            "demo": false,
+            "kind": "pitch",
+            "summary": "На карте отмечен объект «Спортивная площадка». Расстояние по прямой — около 236 м.",
+            "highlight": false,
+            "dateKind": "snapshot",
+            "distanceMeters": 236
+          }
+        ]
+      }
+    },
+    "outside_district": {
+      "query": "Тверская улица, 13",
+      "httpStatus": 404,
+      "response": {
+        "error": "address_not_found",
+        "suggestions": []
+      }
+    },
+    "invalid": {
+      "query": "",
+      "httpStatus": 400,
+      "response": {
+        "error": "invalid_address"
+      }
+    }
+  }
+}

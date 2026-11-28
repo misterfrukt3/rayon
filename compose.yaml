@@ -1,0 +1,75 @@
+services:
+  site:
+    build: .
+    restart: unless-stopped
+    depends_on:
+      - model
+    ports:
+      - "127.0.0.1:${SITE_PORT:-8765}:8765"
+    environment:
+      MODEL_BASE_URL: "http://model:8080/v1"
+      MODEL_NAME: "qwen3-4b-instruct-2507"
+      MODEL_TIMEOUT: "${MODEL_TIMEOUT:-60}"
+      SITE_ORIGIN: "${SITE_ORIGIN:-}"
+      SITE_BASE_PATH: "${SITE_BASE_PATH:-}"
+      PUBLICATION_SEARCH: "${PUBLICATION_SEARCH:-1}"
+      YANDEX_SEARCH_FOLDER_ID: "${YANDEX_SEARCH_FOLDER_ID:-}"
+      YANDEX_SEARCH_API_KEY: "${YANDEX_SEARCH_API_KEY:-}"
+      VK_SEARCH_TOKEN: "${VK_SEARCH_TOKEN:-}"
+      VK_SEARCH_COMMUNITIES: "${VK_SEARCH_COMMUNITIES:-}"
+      MAP_TILE_URL: "${MAP_TILE_URL:-}"
+    volumes:
+      - type: bind
+        source: "${CATALOG_FILE:-./catalog_listings.json}"
+        target: /app/catalog_listings.json
+        read_only: true
+        bind:
+          create_host_path: false
+    healthcheck:
+      test: ["CMD", "python", "-c", "from urllib.request import urlopen; urlopen('http://127.0.0.1:8765/api/catalog', timeout=3).close()"]
+      interval: 20s
+      timeout: 5s
+      retries: 3
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+  model:
+    # llama.cpp b12375
+    image: "ghcr.io/ggml-org/llama.cpp@sha256:c7d58273d753d33a352e5c41ab300c5ae040a16fa4b202231bb606478065c124"
+    restart: unless-stopped
+    command:
+      - "--model"
+      - "/models/Qwen3-4B-Instruct-2507-Q4_K_M.gguf"
+      - "--alias"
+      - "qwen3-4b-instruct-2507"
+      - "--host"
+      - "0.0.0.0"
+      - "--port"
+      - "8080"
+      - "--ctx-size"
+      - "4096"
+      - "--parallel"
+      - "1"
+      - "--jinja"
+      - "--reasoning"
+      - "off"
+      - "--no-ui"
+    volumes:
+      - type: bind
+        source: ./models
+        target: /models
+        read_only: true
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://127.0.0.1:8080/health"]
+      start_period: 40s
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
